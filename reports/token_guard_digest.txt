@@ -1,13 +1,13 @@
 🔄 Token Guard — 1 token(s) refreshed
 
 TOKEN GUARD — weekly OAuth check
-Checked: 2026-11-29T15:48:25Z
-Refreshed: 1 · Need action: 0 · Healthy: 1 · Not configured: 5
+Checked: 2026-11-29T17:13:09Z
+Refreshed: 1 · Need action: 0 · Healthy: 2 · Not configured: 4
 
-⚪ Facebook + Instagram   not_configured  —
-    credentials not set — skipped
+✅ Facebook + Instagram   ok              —
+    token does not expire
 🔄 YouTube / Google       refreshed       0.04d left
-    no expiry recorded yet; rotated: YOUTUBE_ACCESS_TOKEN created
+    token already expired; rotated: YOUTUBE_ACCESS_TOKEN updated
 ✅ Facebook Page token    ok              —
     Page token is valid (no auto-refresh endpoint)
 ⚪ Pinterest              not_configured  —
