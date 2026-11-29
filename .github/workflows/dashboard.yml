@@ -9,7 +9,7 @@ name: SEO Dashboard
 # commit and keep showing the previous week's "pending" state.
 on:
   workflow_run:
-    workflows: ["SEO Doctor Weekly", "Website Health", "SEO Auto-Fix"]
+    workflows: ["SEO Doctor Weekly", "Website Health", "SEO Auto-Fix", "Token Guard Weekly"]
     types: [completed]
   workflow_dispatch: {}
   push:

@@ -1,0 +1,147 @@
+name: Token Guard Weekly
+
+# Every Monday 04:00 UTC (~9:30 AM IST) — one day after the Sunday SEO report.
+# Checks Facebook/Instagram, YouTube, Pinterest, LinkedIn, X and TikTok tokens,
+# refreshes the ones close to expiry, writes back to GitHub Secrets, and emails
+# one heartbeat. No server, no laptop, ₹0.
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  token-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check + refresh tokens
+        env:
+          # Secret-writing PAT (fine-grained: Secrets read+write on this repo).
+          # Without it the run is read-only and the email tells you why.
+          TOKEN_GUARD_PAT: ${{ secrets.TOKEN_GUARD_PAT }}
+          TOKEN_REFRESH_WINDOW_DAYS: ${{ vars.TOKEN_REFRESH_WINDOW_DAYS }}
+
+          # Meta (Facebook + Instagram) — long-lived user token
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_REDIRECT_URI: ${{ secrets.META_REDIRECT_URI }}
+
+          # YouTube / Google
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          YOUTUBE_ACCESS_TOKEN: ${{ secrets.YOUTUBE_ACCESS_TOKEN }}
+          YOUTUBE_REDIRECT_URI: ${{ secrets.YOUTUBE_REDIRECT_URI }}
+
+          # Pinterest
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+          PINTEREST_ACCESS_TOKEN: ${{ secrets.PINTEREST_ACCESS_TOKEN }}
+          PINTEREST_REDIRECT_URI: ${{ secrets.PINTEREST_REDIRECT_URI }}
+
+          # Optional platforms
+          LINKEDIN_CLIENT_ID: ${{ secrets.LINKEDIN_CLIENT_ID }}
+          LINKEDIN_CLIENT_SECRET: ${{ secrets.LINKEDIN_CLIENT_SECRET }}
+          LINKEDIN_REFRESH_TOKEN: ${{ secrets.LINKEDIN_REFRESH_TOKEN }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_REDIRECT_URI: ${{ secrets.LINKEDIN_REDIRECT_URI }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+          X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_REDIRECT_URI: ${{ secrets.X_REDIRECT_URI }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          TIKTOK_REDIRECT_URI: ${{ secrets.TIKTOK_REDIRECT_URI }}
+        run: python -m src.token_guard.main
+
+      - name: Commit health metadata + digest (never tokens)
+        run: |
+          git config user.name "seo-doctor-bot"
+          git config user.email "actions@github.com"
+          git add reports/token_health.json reports/token_guard_digest.txt reports/token_guard_digest.html
+          git diff --quiet && git diff --staged --quiet || git commit -m "Token Guard check $(date +%F)"
+          git push
+
+      # Secrets cannot be read directly inside `if:` — expose a boolean first.
+      - name: Check email config
+        id: smtp
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          if [ -n "$SMTP_HOST" ] && [ -n "$SMTP_USER" ] && [ -n "$SMTP_PASS" ] && [ -n "$MAIL_TO" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Same pattern as the SEO report: without SMTP, a fresh comment on a
+      # rolling issue makes GitHub email watchers. With SMTP, only one clean
+      # digest email is sent below.
+      - name: Post digest comment (GitHub email fallback)
+        if: steps.smtp.outputs.configured != 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const { owner, repo } = context.repo;
+            const text = fs.readFileSync('reports/token_guard_digest.txt', 'utf8').trim();
+            try {
+              await github.rest.issues.getLabel({ owner, repo, name: 'token-health' });
+            } catch {
+              await github.rest.issues.createLabel({
+                owner, repo, name: 'token-health', color: '0e8a16',
+                description: 'Weekly OAuth token health digest',
+              });
+            }
+            const open = await github.paginate(github.rest.issues.listForRepo, {
+              owner, repo, state: 'open', labels: 'token-health', per_page: 100,
+            });
+            const rolling = open.find(i => !i.pull_request && i.title === 'Token Guard — Latest');
+            let number;
+            if (rolling) {
+              number = rolling.number;
+              await github.rest.issues.update({ owner, repo, issue_number: number, body: text });
+            } else {
+              const created = await github.rest.issues.create({
+                owner, repo, title: 'Token Guard — Latest', body: text, labels: ['token-health'],
+              });
+              number = created.data.number;
+            }
+            await github.rest.issues.createComment({
+              owner, repo, issue_number: number,
+              body: `### Token Guard digest\n\n\`\`\`\n${text}\n\`\`\``,
+            });
+
+      # Heartbeat: exactly one email after every run, success or failure.
+      - name: Email token digest
+        if: always()
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+        run: python -m src.token_guard.notify

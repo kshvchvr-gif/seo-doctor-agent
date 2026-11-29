@@ -47,6 +47,14 @@ prioritized report as a GitHub Issue.
     fix history. The parsed data is also emitted as a small JSON index at
     `docs/data/index.json`.
 
+## 🔑 Token Guard (social API token manager)
+
+A separate free workflow, **Token Guard Weekly**, checks Facebook/Instagram,
+YouTube, Pinterest, LinkedIn, X and TikTok tokens every Monday, refreshes the
+ones near expiry, writes the new values back to GitHub Secrets, and emails one
+heartbeat. Status appears on the dashboard under **Social API tokens**. Full
+setup and secrets: **[TOKEN_GUARD.md](TOKEN_GUARD.md)**.
+
 ## One-time setup (~20 minutes)
 
 ### 1. Google Cloud service account (used for both Search Console + GA4)
@@ -89,6 +97,7 @@ Repo → Settings → Secrets and variables → Actions → New repository secre
 | `SMTP_PASS` | SMTP password / app password (Gmail needs a 16-char **App Password**, not the account password) |
 | `MAIL_TO` | recipient(s), comma-separated (e.g. `you@gmail.com`) |
 | `MAIL_FROM` | optional From header; defaults to `SMTP_USER` |
+| `TOKEN_GUARD_PAT` | **Optional (Token Guard).** PAT with Secrets: read+write on this repo so refreshed social tokens can be written back. See [TOKEN_GUARD.md](TOKEN_GUARD.md) |
 
 ### 5. Push this code to that repo
 
@@ -147,8 +156,9 @@ reflect the state at the start of the run (the previous week's PR).
 
 ## Cost
 
-₹0. Search Console API, GA4 API, GitHub Actions (public repo), and Gemini
-free tier embeddings are all free at this site's traffic volume.
+₹0. Search Console API, GA4 API, GitHub Actions (public repo), Gemini
+free tier embeddings, and Token Guard's OAuth refreshes are all free at this
+site's traffic volume.
 
 ## Files
 
@@ -168,9 +178,19 @@ src/
   verify_fixes.py        # Phase 3: verify merged fixes + optional revert PR
   dashboard.py           # Phase 4: build the static dashboard + JSON index
   notify.py              # Phase 5: weekly email digest (stdlib smtplib, optional)
+  token_guard/           # weekly OAuth token health + refresh + email
+    providers.py         #   Meta / Google / Pinterest / LinkedIn / X / TikTok adapters
+    vault.py             #   writes refreshed tokens to GitHub Secrets (libsodium)
+    state.py             #   metadata-only state (no token values)
+    main.py              #   weekly check orchestrator
+    notify.py            #   one heartbeat email per run
+    authorize.py         #   one-time local browser consent helper
   main.py                # orchestrates everything
 fixes_history.json                    # Phase 3: log of applied fixes + outcomes
+reports/token_health.json             # token expiry/status history (no secrets)
+TOKEN_GUARD.md                        # social token connector setup
 .github/workflows/seo-doctor.yml     # the weekly cron schedule
+.github/workflows/token-guard.yml    # the weekly token cron schedule
 .github/workflows/website-health.yml # the daily health cron schedule
 .github/workflows/auto-fix.yml       # Phase 3: verify + open the auto-fix PR
 .github/workflows/dashboard.yml      # Phase 4: build + publish the dashboard to Pages

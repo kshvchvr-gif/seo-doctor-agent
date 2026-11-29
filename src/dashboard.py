@@ -388,6 +388,15 @@ def build_index(reports_dir: str, history_path: str, repo: str) -> dict:
         except ValueError:
             fixes_history = []
 
+    # Token Guard writes metadata only (expiry/status), never token values.
+    token_health = None
+    tp = os.path.join(reports_dir, "token_health.json")
+    if os.path.exists(tp):
+        try:
+            token_health = json.loads(_read(tp) or "null")
+        except ValueError:
+            token_health = None
+
     return {
         "generated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "repo": repo,
@@ -398,6 +407,7 @@ def build_index(reports_dir: str, history_path: str, repo: str) -> dict:
         "health_history": health_history,
         "fix_plan": fix_plan,
         "fixes_history": fixes_history,
+        "token_health": token_health,
     }
 
 
@@ -641,7 +651,8 @@ def build_dashboard_html(index) -> str:
     nav = (f'<a href="#overview">Overview</a> · <a href="#trends">Trends</a> · '
            f'<a href="#technical">Technical</a> · <a href="#pages">Priority pages</a> · '
            f'<a href="#gaps">Content gaps</a> · <a href="#declines">Declines</a> · '
-           f'<a href="#fixes">Fix history</a> · <a href="reports/index.html">All reports</a> · '
+           f'<a href="#fixes">Fix history</a> · <a href="#tokens">Tokens</a> · '
+           f'<a href="reports/index.html">All reports</a> · '
            f'<a href="https://github.com/{ESC(repo)}">Repo</a>')
     header = (f'<header class="top"><div class="wrap"><h1>🩺 KrishnBhakti SEO Dashboard</h1>'
               f'<div class="sub">{ESC(index.get("site",""))} · latest report '
@@ -849,6 +860,36 @@ def build_dashboard_html(index) -> str:
             parts.append('</div>')
     else:
         parts.append('<p class="muted">No fixes have been proposed yet.</p>')
+    parts.append("</section>")
+
+    # ---- Token Guard (weekly OAuth health; metadata only, no secrets)
+    parts.append('<section id="tokens"><h2>Social API tokens</h2>')
+    tokens = index.get("token_health")
+    if tokens and tokens.get("providers"):
+        parts.append(f'<p class="muted">Last checked {ESC(str(tokens.get("last_check") or "—"))}. '
+                     'Token values are never stored here — only status and expiry.</p>')
+        trows = []
+        badge = {"ok": "up", "refreshed": "flat", "action_needed": "down",
+                 "blocked": "down", "not_configured": "flat"}
+        for name, rec in sorted(tokens["providers"].items()):
+            st = rec.get("status") or "unknown"
+            days = rec.get("days_left")
+            day_txt = f"{days:g} days" if isinstance(days, (int, float)) else "—"
+            note = ESC(str(rec.get("message") or ""))
+            if rec.get("reauth_url") and st in ("action_needed", "blocked"):
+                note = _Safe(str(_linkify(rec["reauth_url"], "Re-authorise →")) + " " + note)
+            else:
+                note = _Safe(note)
+            trows.append([
+                ESC(name.replace("_", " ").title()),
+                _Safe(f'<span class="chip {badge.get(st, "flat")}">{ESC(st)}</span>'),
+                ESC(day_txt), ESC(str(rec.get("last_refresh") or "—")),
+                note,
+            ])
+        parts.append(_table(["Platform", "Status", "Valid for", "Last refresh", "Note"], trows))
+    else:
+        parts.append('<p class="muted">Token Guard has not run yet. '
+                     'Enable the <code>Token Guard Weekly</code> workflow to see token health here.</p>')
     parts.append("</section>")
 
     parts.append("</main>")
