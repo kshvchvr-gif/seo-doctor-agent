@@ -2053,7 +2053,8 @@
     "pr": 13,
     "url": "https://github.com/kshvchvr-gif/krishnbhakti-web/pull/13",
     "branch": "seo-autofix",
-    "status": "open",
+    "status": "closed",
+    "close_reason": "Stale 15/22/29 Nov snapshot; CONFLICTING/DIRTY. Merging would overwrite verified Batch 2/3 titles (incl. 6.12, 6.17) and change gita-gpt/homepage metadata. Superseded by current main; Batch 4 held until Batch 3 GSC verification (~11 Dec).",
     "pages": [
       "https://krishnbhakti.com/",
       "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins",
