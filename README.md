@@ -52,8 +52,10 @@ prioritized report as a GitHub Issue.
 A separate free workflow, **Token Guard Weekly**, checks Facebook/Instagram,
 YouTube, Pinterest, LinkedIn, X and TikTok tokens every Monday, refreshes the
 ones near expiry, writes the new values back to GitHub Secrets, and emails one
-heartbeat. Status appears on the dashboard under **Social API tokens**. Full
-setup and secrets: **[TOKEN_GUARD.md](TOKEN_GUARD.md)**.
+heartbeat. Status appears on the dashboard under **Social API tokens**. Existing
+`autopublish2` credentials can be seeded with
+`python -m src.token_guard.seed_from_env --dry-run` / `--write`. Full setup and
+secrets: **[TOKEN_GUARD.md](TOKEN_GUARD.md)**.
 
 ## One-time setup (~20 minutes)
 

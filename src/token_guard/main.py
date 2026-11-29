@@ -68,7 +68,26 @@ def check_all(window_days: int | None = None) -> tuple[dict, list[dict]]:
             continue
 
         redacted_link = spec.auth_link(creds)
-        record["reauth_url"] = redacted_link
+        record["reauth_url"] = redacted_link or (
+            spec.docs if spec.kind == "meta_page" else ""
+        )
+
+        # A Page token (autopublish2's FB_PAGE_TOKEN) has no refresh endpoint:
+        # validate it and alert if revoked. Never attempt a fake refresh.
+        if spec.kind == "meta_page":
+            probe = providers.probe_meta_page(spec, creds)
+            record.update(last_check=store.iso(now), last_error=None,
+                          never_expires=True, expires_at=None, days_left=None)
+            if probe["ok"]:
+                record.update(status="ok", message=probe["message"])
+            else:
+                record.update(
+                    status="action_needed", last_error=probe["message"],
+                    message=f"Page token invalid — reissue it: {probe['message']}",
+                )
+            data["providers"][key] = record
+            results.append({"key": key, "label": spec.label, **record})
+            continue
 
         # Meta publishes the real expiry; use it to catch early revocation.
         forced = False

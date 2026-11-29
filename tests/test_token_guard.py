@@ -2,15 +2,17 @@
 from __future__ import annotations
 
 import datetime as dt
+import io
 import json
 import os
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from unittest.mock import MagicMock, patch
 
 from src import dashboard
 from src.token_guard import main as guard
-from src.token_guard import providers, state as store
+from src.token_guard import providers, seed_from_env, state as store
 from src.token_guard.vault import Vault
 
 
@@ -80,6 +82,41 @@ class ProviderTests(unittest.TestCase):
         self.assertNotIn("abcdefghijklmnopqrstuvwxyz", message)
         self.assertIn("<redacted>", message)
 
+    def test_autopublish_legacy_env_names_are_accepted(self):
+        env = {"YT_CLIENT_ID": "cid", "YT_CLIENT_SECRET": "sec",
+               "YT_REFRESH_TOKEN": "rt"}
+        with patch.dict(os.environ, env, clear=True):
+            spec = providers.PROVIDERS["youtube"]
+            creds = spec.credentials()
+        self.assertEqual(creds["client_id"], "cid")
+        self.assertEqual(creds["client_secret"], "sec")
+        self.assertEqual(creds["refresh_token"], "rt")
+        self.assertTrue(spec.is_configured(creds))
+
+    def test_placeholder_tokens_are_not_configured(self):
+        spec = providers.PROVIDERS["meta_page"]
+        with patch.dict(os.environ, {"META_PAGE_ID": "1057", "META_PAGE_TOKEN": "your_token_here"},
+                        clear=True):
+            self.assertFalse(spec.is_configured(spec.credentials()))
+        with patch.dict(os.environ, {"FB_PAGE_ID": "1057", "FB_PAGE_TOKEN": "EAATirREALSECRET"},
+                        clear=True):
+            creds = spec.credentials()
+            self.assertEqual(creds["client_id"], "1057")
+            self.assertTrue(spec.is_configured(creds))
+
+    def test_page_token_probe_reports_reason_without_leaking_token(self):
+        spec = providers.PROVIDERS["meta_page"]
+        creds = {"client_id": "1057", "access_token": "EAATirSECRETTOKENVALUE"}
+        error = {"error": {"code": 190, "error_subcode": 460,
+                           "message": "session invalidated"}}
+        with patch.object(providers.requests, "get",
+                          return_value=FakeResponse(error, status=400)):
+            probe = providers.probe_meta_page(spec, creds)
+        self.assertFalse(probe["ok"])
+        self.assertIn("code 190", probe["message"])
+        self.assertIn("460", probe["message"])
+        self.assertNotIn("SECRETTOKENVALUE", probe["message"])
+
 
 class VaultTests(unittest.TestCase):
     def test_missing_pat_is_not_configured(self):
@@ -125,6 +162,31 @@ class GuardRunTests(unittest.TestCase):
         self.assertEqual(youtube["status"], "blocked")
         post.assert_not_called()
 
+    def test_page_token_is_checked_without_a_pat(self):
+        env = {"META_PAGE_ID": "1057", "META_PAGE_TOKEN": "EAATirVALUE"}
+        probe = {"ok": False, "message": "Graph rejected token (code 190, subcode 460)"}
+        with patch.dict(os.environ, env, clear=True), \
+             patch.object(providers, "probe_meta_page", return_value=probe), \
+             patch.object(Vault, "set_secret") as setter:
+            _, results = guard.check_all()
+        page = next(r for r in results if r["key"] == "meta_page")
+        self.assertEqual(page["status"], "action_needed")
+        self.assertTrue(page["never_expires"])
+        self.assertIn("tools/explorer", page["reauth_url"])
+        setter.assert_not_called()
+
+    def test_valid_page_token_needs_no_refresh(self):
+        env = {"META_PAGE_ID": "1057", "META_PAGE_TOKEN": "EAATirVALUE"}
+        probe = {"ok": True, "message": "Page token is valid"}
+        with patch.dict(os.environ, env, clear=True), \
+             patch.object(providers, "probe_meta_page", return_value=probe), \
+             patch.object(Vault, "set_secret") as setter:
+            _, results = guard.check_all()
+        page = next(r for r in results if r["key"] == "meta_page")
+        self.assertEqual(page["status"], "ok")
+        self.assertEqual(page["expires_at"], None)
+        setter.assert_not_called()
+
     def test_refresh_updates_secret_without_leaking_token_to_state(self):
         env = {"GOOGLE_CLIENT_ID": "cid", "GOOGLE_CLIENT_SECRET": "sec",
                "GOOGLE_REFRESH_TOKEN": "rt", "YOUTUBE_ACCESS_TOKEN": "at",
@@ -165,6 +227,38 @@ class GuardRunTests(unittest.TestCase):
         guard.write_digest("subject", "body", "<p>body</p>")
         with open(guard.DIGEST_TXT, encoding="utf-8") as f:
             self.assertIn("body", f.read())
+
+
+class SeedFromEnvTests(unittest.TestCase):
+    def test_plan_maps_legacy_keys_and_skips_placeholders(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, ".env")
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write("YT_CLIENT_ID=cid\nYT_CLIENT_SECRET=sec\n"
+                             "YT_REFRESH_TOKEN=rt\nFB_PAGE_ID=1057\n"
+                             "FB_PAGE_TOKEN=your_page_token\nGITHUB_TOKEN=revoked\n")
+            values = seed_from_env.read_env(path)
+            plan = seed_from_env.build_plan(values, "PATVALUE")
+        status = {target: note for _, target, note in plan}
+        self.assertEqual(status["GOOGLE_CLIENT_ID"], "ready")
+        self.assertEqual(status["GOOGLE_REFRESH_TOKEN"], "ready")
+        self.assertEqual(status["META_PAGE_ID"], "ready")
+        self.assertEqual(status["META_PAGE_TOKEN"], "skip (placeholder)")
+        self.assertNotIn("GITHUB_TOKEN", status)  # revoked token is never copied
+
+    def test_dry_run_never_prints_secret_values(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, ".env")
+            with open(path, "w", encoding="utf-8") as handle:
+                handle.write("YT_CLIENT_ID=TOPSECRETID\nFB_PAGE_TOKEN=EAATirTOPSECRET\n")
+            out = io.StringIO()
+            with patch.dict(os.environ, {}, clear=True), redirect_stdout(out):
+                code = seed_from_env.main(["--env", path, "--dry-run"])
+        self.assertEqual(code, 0)
+        printed = out.getvalue()
+        self.assertNotIn("TOPSECRETID", printed)
+        self.assertNotIn("TOPSECRET", printed)
+        self.assertIn("GOOGLE_CLIENT_ID", printed)
 
 
 class DashboardTests(unittest.TestCase):

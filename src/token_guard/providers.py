@@ -41,21 +41,44 @@ class Provider:
     auth_scope: str = ""
     auth_extra: dict = field(default_factory=dict)
     docs: str = ""
+    aliases: dict = field(default_factory=dict)  # canonical env -> legacy env names
+
+    def _env(self, name: str) -> str:
+        value = os.environ.get(name, "").strip()
+        if value:
+            return value
+        for legacy in self.aliases.get(name, []):
+            value = os.environ.get(legacy, "").strip()
+            if value:
+                return value
+        return ""
 
     def credentials(self) -> dict:
-        """Return configured credentials; empty values mean 'not configured'."""
+        """Return configured credentials; empty values mean 'not configured'.
+
+        Legacy names (e.g. autopublish2's YT_*) are accepted transparently.
+        """
         return {
-            "client_id": os.environ.get(self.client_id_env, "").strip(),
-            "client_secret": os.environ.get(self.client_secret_env, "").strip(),
-            "refresh_token": os.environ.get(self.refresh_secret, "").strip() if self.refresh_secret else "",
-            "access_token": os.environ.get(self.access_secret, "").strip(),
-            "redirect_uri": os.environ.get(f"{self.key.upper()}_REDIRECT_URI", "").strip(),
+            "client_id": self._env(self.client_id_env),
+            "client_secret": self._env(self.client_secret_env),
+            "refresh_token": self._env(self.refresh_secret) if self.refresh_secret else "",
+            "access_token": self._env(self.access_secret),
+            "redirect_uri": self._env(f"{self.key.upper()}_REDIRECT_URI"),
         }
 
+    @staticmethod
+    def _usable(value: str) -> bool:
+        v = value.strip().lower()
+        return bool(v) and not v.startswith(("your_", "replace_", "change_", "example", "xxx"))
+
     def is_configured(self, creds: dict) -> bool:
-        needed = [creds["client_id"], creds["client_secret"]]
-        needed.append(creds["refresh_token"] if self.refresh_secret else creds["access_token"])
-        return all(needed)
+        if self.kind == "meta_page":
+            # Page id + page token are both required; no client secret exists.
+            return self._usable(creds["client_id"]) and self._usable(creds["access_token"])
+        values = [creds["client_id"], creds["client_secret"]]
+        # An OAuth2 access token is optional when a refresh token is present.
+        values.append(creds["refresh_token"] if self.refresh_secret else creds["access_token"])
+        return all(self._usable(v) for v in values)
 
     def auth_link(self, creds: dict) -> str:
         """A one-click re-authorisation link for the alert email."""
@@ -97,6 +120,25 @@ PROVIDERS: dict[str, Provider] = {
         auth_scope="https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube.upload",
         auth_extra={"access_type": "offline", "prompt": "consent"},
         docs="https://developers.google.com/identity/protocols/oauth2",
+        # autopublish2 uses the older YT_* names — accept them without a rewrite.
+        aliases={
+            "GOOGLE_CLIENT_ID": ["YT_CLIENT_ID"],
+            "GOOGLE_CLIENT_SECRET": ["YT_CLIENT_SECRET"],
+            "GOOGLE_REFRESH_TOKEN": ["YT_REFRESH_TOKEN"],
+        },
+    ),
+    "meta_page": _p(
+        key="meta_page", label="Facebook Page token", kind="meta_page",
+        # Page tokens have no refresh endpoint: they are issued/renewed in
+        # Graph API Explorer. We only check validity and alert when revoked.
+        client_id_env="META_PAGE_ID", client_secret_env="",
+        access_secret="META_PAGE_TOKEN",
+        default_lifetime=0,
+        aliases={
+            "META_PAGE_ID": ["FB_PAGE_ID"],
+            "META_PAGE_TOKEN": ["FB_PAGE_TOKEN"],
+        },
+        docs="https://developers.facebook.com/tools/explorer/",
     ),
     "pinterest": _p(
         key="pinterest", label="Pinterest", kind="oauth2",
@@ -273,3 +315,34 @@ def probe_meta_expiry(spec: Provider, creds: dict) -> Optional[int]:
         return data.get("expires_at", 0) or 0
     except Exception:  # noqa: BLE001 — probing is best-effort, never fatal
         return None
+
+
+def probe_meta_page(spec: Provider, creds: dict) -> dict:
+    """Validate a Facebook Page token without trying to refresh it.
+
+    A Page token cannot be rotated by an OAuth2 token endpoint; when Graph
+    rejects it (e.g. error 190 after a password change) a human must reissue it
+    in Graph API Explorer. Returns {'ok': bool, 'message': str} with no token
+    values in the message.
+    """
+    page_id = creds.get("client_id", "")
+    token = creds.get("access_token", "")
+    if spec.kind != "meta_page" or not page_id or not token:
+        return {"ok": False, "message": "Page token check skipped — credentials missing"}
+    try:
+        response = requests.get(
+            f"https://graph.facebook.com/{META_GRAPH_VERSION}/{page_id}",
+            params={"fields": "id,name", "access_token": token},
+            timeout=TIMEOUT,
+        )
+        if response.status_code < 400:
+            return {"ok": True, "message": "Page token is valid (no auto-refresh endpoint)"}
+        payload = response.json()
+        err = (payload or {}).get("error") or {}
+        code = err.get("code")
+        subcode = err.get("error_subcode")
+        detail = err.get("message") or "Graph rejected the token"
+        suffix = f" (code {code}, subcode {subcode})" if code else ""
+        return {"ok": False, "message": redact(f"{detail}{suffix}")}
+    except Exception as exc:  # noqa: BLE001 — a failed probe is an actionable alert
+        return {"ok": False, "message": redact(exc)}

@@ -20,6 +20,9 @@ Result also appears on the dashboard: <https://kshvchvr-gif.github.io/seo-doctor
 - Meta long-lived tokens are valid ~60 days; they are refreshed through the
   Graph API before they expire. Page tokens (from `/me/accounts`) usually do
   not expire — use a long-lived **user** token here.
+- The `FB_PAGE_TOKEN` used by autopublish2 is a **Page token**, not a user token.
+  It has no refresh endpoint, so Token Guard only validates it with Graph and
+  emails an alert if it was revoked (it cannot silently renew it).
 
 ## 1. Add the secrets
 
@@ -29,6 +32,7 @@ Repo → Settings → Secrets and variables → Actions → New repository secre
 |---|---|---|
 | `TOKEN_GUARD_PAT` | Fine-grained PAT with **Secrets: read + write** on this repo (classic PAT with `repo` also works) | writing refreshed tokens back. Without it the run is **read-only** and emails a warning |
 | `META_APP_ID`, `META_APP_SECRET`, `META_ACCESS_TOKEN` | Meta app + long-lived user token | Facebook + Instagram |
+| `META_PAGE_ID`, `META_PAGE_TOKEN` | autopublish2 Page token (legacy `FB_PAGE_ID` / `FB_PAGE_TOKEN` names also work) | Facebook Page validity check — **checked, never refreshed** |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REFRESH_TOKEN`, `YOUTUBE_ACCESS_TOKEN` | Google OAuth client (Desktop app or Web) | YouTube |
 | `PINTEREST_APP_ID`, `PINTEREST_APP_SECRET`, `PINTEREST_REFRESH_TOKEN`, `PINTEREST_ACCESS_TOKEN` | Pinterest app credentials | Pinterest |
 | `LINKEDIN_CLIENT_ID`, `LINKEDIN_CLIENT_SECRET`, `LINKEDIN_REFRESH_TOKEN`, `LINKEDIN_ACCESS_TOKEN` | LinkedIn app credentials | LinkedIn (optional) |
@@ -42,7 +46,34 @@ secrets the weekly SEO report already uses** — no new email setup needed.
 Optional repository variable: `TOKEN_REFRESH_WINDOW_DAYS` (default `7`) —
 refresh when fewer than N days remain.
 
-## 2. Get the first token (one time only)
+## 2. Reuse autopublish2 credentials (one-time seeding)
+
+The local `~/autopublish2/.env` can be copied into these Secrets safely. Values
+are encrypted with the repo public key before they leave the machine; the tool
+prints **only names and status**, never token values. It always targets this
+SEO repo, not the `krishnbhakti-web` repo in that file.
+
+```bash
+# preview — no writes
+python -m src.token_guard.seed_from_env --dry-run
+
+# write (PAT needs Secrets: read+write on seo-doctor-agent)
+TOKEN_GUARD_PAT='<new fine-grained PAT>' \
+  python -m src.token_guard.seed_from_env --write
+```
+
+| autopublish2 key | GitHub Secret | Result of the live check |
+|---|---|---|
+| `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REFRESH_TOKEN` | ✅ Google refresh endpoint returned `200`, `expires_in=3599` — usable |
+| `FB_PAGE_ID`, `FB_PAGE_TOKEN` | `META_PAGE_ID`, `META_PAGE_TOKEN` | 🚨 Graph returned `400`, `code 190`, `error_subcode 460` (session invalidated after a password change) — must be reissued in Graph API Explorer |
+| `GITHUB_TOKEN` | *not copied* | 🚨 `/user` returned `401` — revoked; create a fresh `TOKEN_GUARD_PAT` instead |
+| `PINTEREST_TOKEN`, `PINTEREST_BOARD_ID` | *not copied* | ⚪ placeholders (`your_...`); real Pinterest app credentials are still required |
+
+Placeholders and the revoked `GITHUB_TOKEN` are skipped automatically. The
+workflow also accepts the old `YT_*` / `FB_*` secret names as fallbacks, so an
+existing setup keeps working after the rename.
+
+## 3. Get the first token (one time only)
 
 Create an OAuth app on each platform, register `http://localhost:8080/callback`
 as a redirect URI, then from a local terminal in this repo:
@@ -69,7 +100,7 @@ token. Nothing is saved to disk unless you pass `--update-secrets`.
 
 For X, the script generates the required PKCE `code_challenge` automatically.
 
-## 3. Enable the workflow
+## 4. Enable the workflow
 
 Push the code, then Actions tab → enable **Token Guard Weekly**. You can click
 "Run workflow" to test immediately. The `token-health` issue label is created

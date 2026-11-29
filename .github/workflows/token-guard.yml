@@ -1,7 +1,8 @@
 name: Token Guard Weekly
 
 # Every Monday 04:00 UTC (~9:30 AM IST) — one day after the Sunday SEO report.
-# Checks Facebook/Instagram, YouTube, Pinterest, LinkedIn, X and TikTok tokens,
+# Checks Facebook/Instagram (including the autopublish2 Page token), YouTube,
+# Pinterest, LinkedIn, X and TikTok tokens,
 # refreshes the ones close to expiry, writes back to GitHub Secrets, and emails
 # one heartbeat. No server, no laptop, ₹0.
 on:
@@ -41,10 +42,15 @@ jobs:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           META_REDIRECT_URI: ${{ secrets.META_REDIRECT_URI }}
 
-          # YouTube / Google
-          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
-          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
-          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          # autopublish2 Facebook Page token — checked only, never rotated.
+          # The FB_* fallbacks let you keep the old secret names if you prefer.
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID || secrets.FB_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN || secrets.FB_PAGE_TOKEN }}
+
+          # YouTube / Google (YT_* are the legacy autopublish2 names)
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID || secrets.YT_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET || secrets.YT_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN || secrets.YT_REFRESH_TOKEN }}
           YOUTUBE_ACCESS_TOKEN: ${{ secrets.YOUTUBE_ACCESS_TOKEN }}
           YOUTUBE_REDIRECT_URI: ${{ secrets.YOUTUBE_REDIRECT_URI }}
 
