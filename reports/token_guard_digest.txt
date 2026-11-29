@@ -1,0 +1,26 @@
+🔄 Token Guard — 1 token(s) refreshed
+
+TOKEN GUARD — weekly OAuth check
+Checked: 2026-11-29T15:48:25Z
+Refreshed: 1 · Need action: 0 · Healthy: 1 · Not configured: 5
+
+⚪ Facebook + Instagram   not_configured  —
+    credentials not set — skipped
+🔄 YouTube / Google       refreshed       0.04d left
+    no expiry recorded yet; rotated: YOUTUBE_ACCESS_TOKEN created
+✅ Facebook Page token    ok              —
+    Page token is valid (no auto-refresh endpoint)
+⚪ Pinterest              not_configured  —
+    credentials not set — skipped
+⚪ LinkedIn               not_configured  —
+    credentials not set — skipped
+⚪ X / Twitter            not_configured  —
+    credentials not set — skipped
+⚪ TikTok                 not_configured  —
+    credentials not set — skipped
+
+Token values are never stored in the repo — only expiry/status metadata.
+Dashboard: https://kshvchvr-gif.github.io/seo-doctor-agent/
+Actions:   https://github.com/kshvchvr-gif/seo-doctor-agent/actions
+
+— Yeh email har Monday aati hai. Na aaye to Actions page check karo.

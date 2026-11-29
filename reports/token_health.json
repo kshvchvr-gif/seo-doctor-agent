@@ -1,0 +1,111 @@
+{
+  "history": [
+    {
+      "checked_at": "2026-11-29T15:48:26Z",
+      "statuses": {
+        "linkedin": "not_configured",
+        "meta": "not_configured",
+        "meta_page": "ok",
+        "pinterest": "not_configured",
+        "tiktok": "not_configured",
+        "x": "not_configured",
+        "youtube": "refreshed"
+      }
+    }
+  ],
+  "last_check": "2026-11-29T15:48:25Z",
+  "providers": {
+    "linkedin": {
+      "days_left": null,
+      "expires_at": null,
+      "last_check": "2026-11-29T15:48:25Z",
+      "last_error": null,
+      "last_refresh": null,
+      "lifetime_days": null,
+      "message": "credentials not set — skipped",
+      "never_expires": false,
+      "reauth_url": "",
+      "refresh_count": 0,
+      "status": "not_configured"
+    },
+    "meta": {
+      "days_left": null,
+      "expires_at": null,
+      "last_check": "2026-11-29T15:48:25Z",
+      "last_error": null,
+      "last_refresh": null,
+      "lifetime_days": null,
+      "message": "credentials not set — skipped",
+      "never_expires": false,
+      "reauth_url": "",
+      "refresh_count": 0,
+      "status": "not_configured"
+    },
+    "meta_page": {
+      "days_left": null,
+      "expires_at": null,
+      "last_check": "2026-11-29T15:48:25Z",
+      "last_error": null,
+      "last_refresh": null,
+      "lifetime_days": null,
+      "message": "Page token is valid (no auto-refresh endpoint)",
+      "never_expires": true,
+      "reauth_url": "https://developers.facebook.com/tools/explorer/",
+      "refresh_count": 0,
+      "status": "ok"
+    },
+    "pinterest": {
+      "days_left": null,
+      "expires_at": null,
+      "last_check": "2026-11-29T15:48:25Z",
+      "last_error": null,
+      "last_refresh": null,
+      "lifetime_days": null,
+      "message": "credentials not set — skipped",
+      "never_expires": false,
+      "reauth_url": "",
+      "refresh_count": 0,
+      "status": "not_configured"
+    },
+    "tiktok": {
+      "days_left": null,
+      "expires_at": null,
+      "last_check": "2026-11-29T15:48:25Z",
+      "last_error": null,
+      "last_refresh": null,
+      "lifetime_days": null,
+      "message": "credentials not set — skipped",
+      "never_expires": false,
+      "reauth_url": "",
+      "refresh_count": 0,
+      "status": "not_configured"
+    },
+    "x": {
+      "days_left": null,
+      "expires_at": null,
+      "last_check": "2026-11-29T15:48:25Z",
+      "last_error": null,
+      "last_refresh": null,
+      "lifetime_days": null,
+      "message": "credentials not set — skipped",
+      "never_expires": false,
+      "reauth_url": "",
+      "refresh_count": 0,
+      "status": "not_configured"
+    },
+    "youtube": {
+      "days_left": 0.04,
+      "expires_at": "2026-11-29T16:48:24Z",
+      "last_check": "2026-11-29T15:48:25Z",
+      "last_error": null,
+      "last_refresh": "2026-11-29T15:48:25Z",
+      "lifetime_days": 0.04,
+      "message": "no expiry recorded yet; rotated: YOUTUBE_ACCESS_TOKEN created",
+      "never_expires": false,
+      "reauth_url": "https://accounts.google.com/o/oauth2/v2/auth?client_id=416420896309-v3lrpalhf1i8mn22r6ukslp731554end.apps.googleusercontent.com&response_type=code&redirect_uri=http%3A%2F%2Flocalhost%3A8080%2Fcallback&state=token-guard-youtube&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload&access_type=offline&prompt=consent",
+      "refresh_count": 1,
+      "status": "refreshed"
+    }
+  },
+  "schema": 1
+}
