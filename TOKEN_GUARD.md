@@ -46,32 +46,36 @@ secrets the weekly SEO report already uses** — no new email setup needed.
 Optional repository variable: `TOKEN_REFRESH_WINDOW_DAYS` (default `7`) —
 refresh when fewer than N days remain.
 
-## 2. Reuse autopublish2 credentials (one-time seeding)
+## 2. Autopublish2 / PythonAnywhere credentials (already seeded)
 
-The local `~/autopublish2/.env` can be copied into these Secrets safely. Values
-are encrypted with the repo public key before they leave the machine; the tool
-prints **only names and status**, never token values. It always targets this
-SEO repo, not the `krishnbhakti-web` repo in that file.
+The PythonAnywhere `.env` (`/home/kshvchvr/panchang/.env`) and the local
+`~/autopublish2/.env` were checked read-only. The **working** values are now in
+this repo's GitHub Secrets; values were encrypted with the repo public key and
+never printed or written to any repo file.
+
+| Source | GitHub Secret | Live check / outcome |
+|---|---|---|
+| local `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REFRESH_TOKEN` | ✅ Google refresh returned `200`, `expires_in=3599`; the first run also created `YOUTUBE_ACCESS_TOKEN` |
+| PA `FB_PAGE_ID`, `FB_PAGE_TOKEN` | `META_PAGE_ID`, `META_PAGE_TOKEN` | ✅ Graph returned `200`; dashboard row `Facebook Page token` is healthy. The older local token (`code 190`, `subcode 460`) was **not** used |
+| PA `GITHUB_TOKEN` (`repo, workflow`) | `TOKEN_GUARD_PAT` | ✅ `/user` and the secret public-key endpoint returned `200`; secret writes confirmed |
+| local `GITHUB_TOKEN` | *not copied* | 🚨 `/user` returned `401` — revoked |
+| PA `YT_REFRESH_TOKEN` | *not copied* | 🚨 refresh returned `400`; the local one was used instead |
+| `PINTEREST_TOKEN`, `PINTEREST_BOARD_ID` | *not copied* | ⚪ placeholders (`your_...`); real Pinterest app credentials are still required |
+| PA `IG_ACCESS_TOKEN` | *not copied* | ✅ valid, but the current Meta adapter needs app credentials, not a raw IG token |
+
+To repeat a **local** seeding later:
 
 ```bash
-# preview — no writes
-python -m src.token_guard.seed_from_env --dry-run
-
-# write (PAT needs Secrets: read+write on seo-doctor-agent)
-TOKEN_GUARD_PAT='<new fine-grained PAT>' \
-  python -m src.token_guard.seed_from_env --write
+python -m src.token_guard.seed_from_env --dry-run   # preview only
+TOKEN_GUARD_PAT='<PAT>' python -m src.token_guard.seed_from_env --write
 ```
 
-| autopublish2 key | GitHub Secret | Result of the live check |
-|---|---|---|
-| `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REFRESH_TOKEN` | ✅ Google refresh endpoint returned `200`, `expires_in=3599` — usable |
-| `FB_PAGE_ID`, `FB_PAGE_TOKEN` | `META_PAGE_ID`, `META_PAGE_TOKEN` | 🚨 Graph returned `400`, `code 190`, `error_subcode 460` (session invalidated after a password change) — must be reissued in Graph API Explorer |
-| `GITHUB_TOKEN` | *not copied* | 🚨 `/user` returned `401` — revoked; create a fresh `TOKEN_GUARD_PAT` instead |
-| `PINTEREST_TOKEN`, `PINTEREST_BOARD_ID` | *not copied* | ⚪ placeholders (`your_...`); real Pinterest app credentials are still required |
+The tool always targets this SEO repo, skips placeholders/revoked tokens, and
+accepts the old `YT_*` / `FB_*` secret names as fallbacks.
 
-Placeholders and the revoked `GITHUB_TOKEN` are skipped automatically. The
-workflow also accepts the old `YT_*` / `FB_*` secret names as fallbacks, so an
-existing setup keeps working after the rename.
+> **Email note:** this repo currently has no `SMTP_*` / `MAIL_TO` secrets, so
+> the test run used the GitHub issue-comment fallback (`Token Guard — Latest`).
+> Add those secrets (same ones as the SEO report) to get the real digest email.
 
 ## 3. Get the first token (one time only)
 
