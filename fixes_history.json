@@ -502,9 +502,23 @@
         ]
       }
     ],
-    "direction": "pending",
+    "direction": "improved",
     "merged_at": "2026-11-08T15:29:54Z",
-    "merge_commit_sha": "229497974141b7028801360a20dc003b0ddbee2c"
+    "merge_commit_sha": "229497974141b7028801360a20dc003b0ddbee2c",
+    "verification": {
+      "direction": "improved",
+      "before": {
+        "clicks": 4.0,
+        "impressions": 376.0
+      },
+      "before_days": 28,
+      "after": {
+        "clicks": 5.0,
+        "impressions": 222.0
+      },
+      "after_days": 17,
+      "checked_on": "2026-11-29"
+    }
   },
   {
     "date": "2026-11-08",
@@ -590,9 +604,23 @@
         ]
       }
     ],
-    "direction": "pending",
+    "direction": "improved",
     "merged_at": "2026-11-08T15:42:32Z",
-    "merge_commit_sha": "d11921aa0fd9461e3c3795d2dd93769f4b754832"
+    "merge_commit_sha": "d11921aa0fd9461e3c3795d2dd93769f4b754832",
+    "verification": {
+      "direction": "improved",
+      "before": {
+        "clicks": 3.0,
+        "impressions": 212.0
+      },
+      "before_days": 28,
+      "after": {
+        "clicks": 4.0,
+        "impressions": 105.0
+      },
+      "after_days": 17,
+      "checked_on": "2026-11-29"
+    }
   },
   {
     "date": "2026-11-08",
@@ -728,9 +756,23 @@
         ]
       }
     ],
-    "direction": "pending",
+    "direction": "worse",
     "merged_at": "2026-11-08T15:46:11Z",
-    "merge_commit_sha": "d28b53742e60b60e6c01d1263aa942d7220b49a2"
+    "merge_commit_sha": "d28b53742e60b60e6c01d1263aa942d7220b49a2",
+    "verification": {
+      "direction": "worse",
+      "before": {
+        "clicks": 2.0,
+        "impressions": 293.0
+      },
+      "before_days": 28,
+      "after": {
+        "clicks": 0.0,
+        "impressions": 91.0
+      },
+      "after_days": 17,
+      "checked_on": "2026-11-29"
+    }
   },
   {
     "date": "2026-11-08",
@@ -962,9 +1004,23 @@
         ]
       }
     ],
-    "direction": "pending",
+    "direction": "improved",
     "merged_at": "2026-11-08T15:56:24Z",
-    "merge_commit_sha": "36678712bfb96d2fb59c8b90ab035a4f6c259f93"
+    "merge_commit_sha": "36678712bfb96d2fb59c8b90ab035a4f6c259f93",
+    "verification": {
+      "direction": "improved",
+      "before": {
+        "clicks": 4.0,
+        "impressions": 362.0
+      },
+      "before_days": 28,
+      "after": {
+        "clicks": 3.0,
+        "impressions": 297.0
+      },
+      "after_days": 17,
+      "checked_on": "2026-11-29"
+    }
   },
   {
     "date": "2026-11-10",
@@ -1433,7 +1489,21 @@
     ],
     "merged_at": "2026-11-10T18:15:41Z",
     "merge_commit_sha": "2e13513e21190c6b8b50f7e8d6c7f462716768af",
-    "direction": "pending"
+    "direction": "improved",
+    "verification": {
+      "direction": "improved",
+      "before": {
+        "clicks": 7.0,
+        "impressions": 1506.0
+      },
+      "before_days": 28,
+      "after": {
+        "clicks": 11.0,
+        "impressions": 791.0
+      },
+      "after_days": 15,
+      "checked_on": "2026-11-29"
+    }
   },
   {
     "date": "2026-11-22",
@@ -1597,7 +1667,9 @@
     ],
     "direction": "pending",
     "closed_at": "2026-11-23T16:16:12Z",
-    "close_reason": "Stale pre-Batch-2 snapshot; CONFLICTING/DIRTY. Merging would revert Batch 2 titles/meta and change homepage/gita-gpt branding. Superseded by current main."
+    "close_reason": "Stale pre-Batch-2 snapshot; CONFLICTING/DIRTY. Merging would revert Batch 2 titles/meta and change homepage/gita-gpt branding. Superseded by current main.",
+    "merged_at": null,
+    "merge_commit_sha": null
   },
   {
     "date": "2026-11-23",
@@ -1975,5 +2047,215 @@
     },
     "merged_at": "2026-11-27T17:19:51Z",
     "merge_commit_sha": "274c9ac559cbe494447ba36a2f01cf0e64d88cbb"
+  },
+  {
+    "date": "2026-11-29",
+    "pr": 13,
+    "url": "https://github.com/kshvchvr-gif/krishnbhakti-web/pull/13",
+    "branch": "seo-autofix",
+    "status": "open",
+    "pages": [
+      "https://krishnbhakti.com/",
+      "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins",
+      "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering",
+      "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop",
+      "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you",
+      "https://krishnbhakti.com/gita-gpt",
+      "https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-38-mind-distraction"
+    ],
+    "files": [
+      "english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins.html",
+      "english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering.html",
+      "english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop.html",
+      "english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you.html",
+      "gita-gpt.html",
+      "hindi-blogs/bhagavad-gita-6-38-mind-distraction.html",
+      "index.html"
+    ],
+    "fixes": [
+      {
+        "file": "english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins.html",
+        "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 6.12: How to Focus the Mind in Meditation",
+            "new": "Bhagavad Gita 6.12: How to Meditate & Control the Mind"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "Bhagavad Gita 6.12: How to Focus the Mind in Meditation",
+            "new": "Bhagavad Gita 6.12: How to Meditate & Control the Mind"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "Read Bhagavad Gita 6.12 meaning. Learn how to sit, make the mind one-pointed, and control senses for inner purification through simple meditation.",
+            "new": "Read Bhagavad Gita 6.12 meaning. Learn Krishna's simple steps for meditation, controlling senses, and purifying the mind through steady practice."
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "Read Bhagavad Gita 6.12 meaning. Learn how to sit, make the mind one-pointed, and control senses for inner purification through simple meditation.",
+            "new": "Read Bhagavad Gita 6.12 meaning. Learn Krishna's simple steps for meditation, controlling senses, and purifying the mind through steady practice."
+          }
+        ]
+      },
+      {
+        "file": "english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering.html",
+        "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 6.17: Yuktahara Viharasya — Balance &amp; End Suffering",
+            "new": "Bhagavad Gita 6.17: Yuktahara Viharasya Meaning & Life Balance"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "Bhagavad Gita 6.17: Yuktahara Viharasya — Balance &amp; End Suffering",
+            "new": "Bhagavad Gita 6.17: Yuktahara Viharasya Meaning & Life Balance"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "Discover Bhagavad Gita 6.17 meaning. Krishna explains how balanced eating, rest, work, and sleep (yuktahara viharasya) end all suffering in life.",
+            "new": "Discover Bhagavad Gita 6.17 meaning. Learn how Yuktahara Viharasya — balanced eating, rest, work, and sleep — naturally ends all suffering in daily life."
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "Discover Bhagavad Gita 6.17 meaning. Krishna explains how balanced eating, rest, work, and sleep (yuktahara viharasya) end all suffering in life.",
+            "new": "Discover Bhagavad Gita 6.17 meaning. Learn how Yuktahara Viharasya — balanced eating, rest, work, and sleep — naturally ends all suffering in daily life."
+          }
+        ]
+      },
+      {
+        "file": "english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop.html",
+        "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 6.38: Dealing with Spiritual Failure",
+            "new": "Bhagavad Gita 6.38: Dealing with Spiritual Failure & Wandering Mind"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "Bhagavad Gita 6.38: Dealing with Spiritual Failure",
+            "new": "Bhagavad Gita 6.38: Dealing with Spiritual Failure & Wandering Mind"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "Does your mind wander during meditation? Krishna explains why it's not a failure, but a part of the journey in Bhagavad Gita 6.38.",
+            "new": "Explore Bhagavad Gita 6.38. Does your mind wander during meditation? Discover Krishna's profound perspective on spiritual failure and why effort is never lost."
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "Does your mind wander during meditation? Krishna explains why it's not a failure, but a part of the journey in Bhagavad Gita 6.38.",
+            "new": "Explore Bhagavad Gita 6.38. Does your mind wander during meditation? Discover Krishna's profound perspective on spiritual failure and why effort is never lost."
+          }
+        ]
+      },
+      {
+        "file": "english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you.html",
+        "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 6.6: Atmana Sargo Jitah &amp; Mind Control Meaning",
+            "new": "Bhagavad Gita 6.6: Atmana Sargo Jitah & Mind Control Meaning"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "Bhagavad Gita 6.6: Atmana Sargo Jitah &amp; Mind Control Meaning",
+            "new": "Bhagavad Gita 6.6: Atmana Sargo Jitah & Mind Control Meaning"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "Discover Bhagavad Gita 6.6 meaning of Atmana Sargo Jitah. Learn how a controlled mind becomes your best friend and an uncontrolled mind becomes your enemy.",
+            "new": "Explore Bhagavad Gita 6.6 meaning of Atmana Sargo Jitah. Learn how a controlled mind becomes your best friend and an uncontrolled mind becomes your enemy."
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "Discover Bhagavad Gita 6.6 meaning of Atmana Sargo Jitah. Learn how a controlled mind becomes your best friend and an uncontrolled mind becomes your enemy.",
+            "new": "Explore Bhagavad Gita 6.6 meaning of Atmana Sargo Jitah. Learn how a controlled mind becomes your best friend and an uncontrolled mind becomes your enemy."
+          }
+        ]
+      },
+      {
+        "file": "gita-gpt.html",
+        "url": "https://krishnbhakti.com/gita-gpt",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "गीता GPT: भगवद् गीता से अपने जीवन के प्रश्नों के उत्तर पाएं",
+            "new": "गीता GPT: भगवद् गीता के ज्ञान से अपने जीवन के प्रश्नों के उत्तर पाएं"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "गीता GPT: भगवद् गीता से अपने जीवन के प्रश्नों के उत्तर पाएं",
+            "new": "गीता GPT: भगवद् गीता के ज्ञान से अपने जीवन के प्रश्नों के उत्तर पाएं"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "मुफ़्त गीता GPT का उपयोग करें और हिंदी व अंग्रेजी में भगवद् गीता के ज्ञान से जीवन के प्रश्नों के उत्तर पाएं। कोई साइनअप आवश्यक नहीं है।",
+            "new": "मुफ़्त गीता GPT ऑनलाइन टूल का उपयोग करें। हिंदी और अंग्रेजी में भगवद् गीता के श्लोकों के आधार पर जीवन की उलझनों के व्यावहारिक उत्तर पाएं। कोई साइनअप आवश्यक नहीं।"
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "मुफ़्त गीता GPT का उपयोग करें और हिंदी व अंग्रेजी में भगवद् गीता के ज्ञान से जीवन के प्रश्नों के उत्तर पाएं। कोई साइनअप आवश्यक नहीं है।",
+            "new": "मुफ़्त गीता GPT ऑनलाइन टूल का उपयोग करें। हिंदी और अंग्रेजी में भगवद् गीता के श्लोकों के आधार पर जीवन की उलझनों के व्यावहारिक उत्तर पाएं। कोई साइनअप आवश्यक नहीं।"
+          }
+        ]
+      },
+      {
+        "file": "hindi-blogs/bhagavad-gita-6-38-mind-distraction.html",
+        "url": "https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-38-mind-distraction",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "भगवद गीता 6.38: ध्यान में मन भटकना क्या असफलता है?",
+            "new": "भगवद गीता 6.38: ध्यान में मन भटकना असफलता है? जानिए अर्थ"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "भगवद गीता 6.38: ध्यान में मन भटकना क्या असफलता है?",
+            "new": "भगवद गीता 6.38: ध्यान में मन भटकना असफलता है? जानिए अर्थ"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "भगवद गीता 6.38 के अनुसार ध्यान में मन भटकना असफलता नहीं है। जानें कृष्ण ने अर्जुन के डर को कैसे दूर किया और इसका आधुनिक जीवन में क्या अर्थ है।",
+            "new": "भगवद गीता 6.38 के अनुसार ध्यान में मन भटकना असफलता नहीं है। जानें कृष्ण ने अर्जुन के डर को कैसे दूर किया और इसका अभ्यास में क्या अर्थ है।"
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "भगवद गीता 6.38 के अनुसार ध्यान में मन भटकना असफलता नहीं है। जानें कृष्ण ने अर्जुन के डर को कैसे दूर किया और इसका आधुनिक जीवन में क्या अर्थ है।",
+            "new": "भगवद गीता 6.38 के अनुसार ध्यान में मन भटकना असफलता नहीं है। जानें कृष्ण ने अर्जुन के डर को कैसे दूर किया और इसका अभ्यास में क्या अर्थ है।"
+          }
+        ]
+      },
+      {
+        "file": "index.html",
+        "url": "https://krishnbhakti.com/",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita Daily Shlokas in Hindi with Meaning",
+            "new": "Bhagavad Gita Daily Shlokas in Hindi with Meaning | Krishna Bhakti"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "Bhagavad Gita Daily Shlokas in Hindi with Meaning",
+            "new": "Bhagavad Gita Daily Shlokas in Hindi with Meaning | Krishna Bhakti"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "पढ़ें भगवद गीता के दैनिक श्लोक हिंदी अर्थ सहित। जानिए श्री कृष्ण की दिव्य शिक्षाएँ और अपनी आध्यात्मिक यात्रा को बनाएं सरल।",
+            "new": "भगवद गीता के दैनिक श्लोक हिंदी अर्थ सहित और श्री कृष्ण की दिव्य शिक्षाएँ। Read daily Bhagavad Gita shlokas in Hindi with meaning to transform your life."
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "पढ़ें भगवद गीता के दैनिक श्लोक हिंदी अर्थ सहित। जानिए श्री कृष्ण की दिव्य शिक्षाएँ और अपनी आध्यात्मिक यात्रा को बनाएं सरल।",
+            "new": "भगवद गीता के दैनिक श्लोक हिंदी अर्थ सहित और श्री कृष्ण की दिव्य शिक्षाएँ। Read daily Bhagavad Gita shlokas in Hindi with meaning to transform your life."
+          }
+        ]
+      }
+    ],
+    "direction": "pending"
   }
 ]
