@@ -2257,6 +2257,152 @@
         ]
       }
     ],
+    "direction": "pending",
+    "merged_at": null,
+    "merge_commit_sha": null
+  },
+  {
+    "date": "2026-12-06",
+    "pr": 14,
+    "url": "https://github.com/kshvchvr-gif/krishnbhakti-web/pull/14",
+    "branch": "seo-autofix",
+    "status": "open",
+    "pages": [
+      "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins",
+      "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering",
+      "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop",
+      "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you",
+      "https://krishnbhakti.com/gita-gpt"
+    ],
+    "files": [
+      "english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins.html",
+      "english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering.html",
+      "english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop.html",
+      "english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you.html",
+      "gita-gpt.html"
+    ],
+    "fixes": [
+      {
+        "file": "english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins.html",
+        "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 6.12: How to Meditate &amp; Control the Mind",
+            "new": "Bhagavad Gita 6.12: How to Begin Meditation and Focus the Mind"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "Bhagavad Gita 6.12: How to Meditate &amp; Control the Mind",
+            "new": "Bhagavad Gita 6.12: How to Begin Meditation and Focus the Mind"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "Read Bhagavad Gita 6.12 meaning. Learn Krishna's simple steps for meditation, controlling senses, and purifying the mind through steady practice.",
+            "new": "Read Bhagavad Gita 6.12 meaning. Learn Krishna's direct instructions on how to sit, make the mind one-pointed, control senses, and begin meditation."
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "Read Bhagavad Gita 6.12 meaning. Learn Krishna's simple steps for meditation, controlling senses, and purifying the mind through steady practice.",
+            "new": "Read Bhagavad Gita 6.12 meaning. Learn Krishna's direct instructions on how to sit, make the mind one-pointed, control senses, and begin meditation."
+          }
+        ]
+      },
+      {
+        "file": "english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering.html",
+        "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 6.17: Yuktahara Viharasya Meaning &amp; Life Balance",
+            "new": "Bhagavad Gita 6.17: Yuktahara Viharasya — Balance & End Suffering"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "Bhagavad Gita 6.17: Yuktahara Viharasya Meaning &amp; Life Balance",
+            "new": "Bhagavad Gita 6.17: Yuktahara Viharasya — Balance & End Suffering"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "Discover Bhagavad Gita 6.17 meaning. Learn how Yuktahara Viharasya — balanced eating, rest, work, and sleep — naturally ends all suffering in daily life.",
+            "new": "Discover Bhagavad Gita 6.17 meaning. Learn how Lord Krishna's formula of yuktahara viharasya—balanced eating, rest, work, and sleep—ends all suffering."
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "Discover Bhagavad Gita 6.17 meaning. Learn how Yuktahara Viharasya — balanced eating, rest, work, and sleep — naturally ends all suffering in daily life.",
+            "new": "Discover Bhagavad Gita 6.17 meaning. Learn how Lord Krishna's formula of yuktahara viharasya—balanced eating, rest, work, and sleep—ends all suffering."
+          }
+        ]
+      },
+      {
+        "file": "english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop.html",
+        "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 6.38: Dealing with Spiritual Failure &amp; Wandering Mind",
+            "new": "Bhagavad Gita 6.38: Dealing with Spiritual Failure & Mind"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "Bhagavad Gita 6.38: Dealing with Spiritual Failure &amp; Wandering Mind",
+            "new": "Bhagavad Gita 6.38: Dealing with Spiritual Failure & Mind"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "Explore Bhagavad Gita 6.38. Does your mind wander during meditation? Discover Krishna's profound perspective on spiritual failure and why effort is never lost.",
+            "new": "Does your mind wander during meditation? Krishna explains why it is not a failure, but a part of the journey in Bhagavad Gita 6.38 verse analysis."
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "Explore Bhagavad Gita 6.38. Does your mind wander during meditation? Discover Krishna's profound perspective on spiritual failure and why effort is never lost.",
+            "new": "Does your mind wander during meditation? Krishna explains why it is not a failure, but a part of the journey in Bhagavad Gita 6.38 verse analysis."
+          }
+        ]
+      },
+      {
+        "file": "english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you.html",
+        "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 6.6: Atmana Sargo Jitah &amp; Mind Control Meaning",
+            "new": "Bhagavad Gita 6.6: Atmana Sargo Jitah Meaning — Mind Is Your Friend"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "Bhagavad Gita 6.6: Atmana Sargo Jitah &amp; Mind Control Meaning",
+            "new": "Bhagavad Gita 6.6: Atmana Sargo Jitah Meaning — Mind Is Your Friend"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "Explore Bhagavad Gita 6.6 meaning of Atmana Sargo Jitah. Learn how a controlled mind becomes your best friend and an uncontrolled mind becomes your enemy.",
+            "new": "Explore Atmana Sargo Jitah meaning in Bhagavad Gita 6.6. Learn how a controlled mind is your best friend and an uncontrolled mind is your greatest enemy."
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "Explore Bhagavad Gita 6.6 meaning of Atmana Sargo Jitah. Learn how a controlled mind becomes your best friend and an uncontrolled mind becomes your enemy.",
+            "new": "Explore Atmana Sargo Jitah meaning in Bhagavad Gita 6.6. Learn how a controlled mind is your best friend and an uncontrolled mind is your greatest enemy."
+          }
+        ]
+      },
+      {
+        "file": "gita-gpt.html",
+        "url": "https://krishnbhakti.com/gita-gpt",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "गीता GPT: भगवद् गीता के ज्ञान से अपने जीवन के प्रश्नों के उत्तर पाएं",
+            "new": "Gita GPT Free: Ask Life Questions & Get Bhagavad Gita Answers"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "गीता GPT: भगवद् गीता के ज्ञान से अपने जीवन के प्रश्नों के उत्तर पाएं",
+            "new": "Gita GPT Free: Ask Life Questions & Get Bhagavad Gita Answers"
+          }
+        ]
+      }
+    ],
     "direction": "pending"
   }
 ]
