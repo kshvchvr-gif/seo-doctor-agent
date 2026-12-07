@@ -155,7 +155,46 @@ def _merge_fixes(prev_fixes, new_fixes):
 
 
 
-def _record_history(branch, pr, result, plan):
+PROTECTED_FILES = {p.strip() for p in os.environ.get(
+    "AUTOFIX_PROTECTED_FILES", "index.html,gita-gpt.html").split(",") if p.strip()}
+
+
+def _manual_merged_files() -> set[str]:
+    """Files already changed by merged manual/batch PRs — do not overwrite."""
+    out: set[str] = set()
+    if not os.path.exists(HISTORY_PATH):
+        return out
+    try:
+        history = json.loads(open(HISTORY_PATH, encoding="utf-8").read() or "[]")
+    except Exception:
+        return out
+    for e in history if isinstance(history, list) else []:
+        if e.get("status") == "merged" and e.get("pr") not in (None,):
+            # Merged manual/site PRs (Batch 2/3/health fixes etc.) are treated as
+            # source of truth; auto-fix must not churn them.
+            for f in e.get("files") or []:
+                if isinstance(f, str) and f.endswith(".html"):
+                    out.add(f)
+    return out
+
+
+def _filter_plan(plan: dict) -> tuple[dict, list[dict]]:
+    """Drop unsafe/stale targets before applying to a fresh main checkout."""
+    protected = set(PROTECTED_FILES)
+    locked = _manual_merged_files()
+    kept, skipped = [], []
+    for fix in (plan.get("fixes") or []):
+        f = (fix.get("file") or "").strip()
+        if f in protected:
+            skipped.append({**fix, "skip_reason": "protected file (homepage/gita-gpt)"})
+        elif f in locked:
+            skipped.append({**fix, "skip_reason": "locked by merged manual batch"})
+        else:
+            kept.append(fix)
+    return {"fixes": kept}, skipped
+
+
+def _record_history(branch, pr, result, plan, fresh_base: bool = False):
     history = []
     if os.path.exists(HISTORY_PATH):
         with open(HISTORY_PATH, "r", encoding="utf-8") as f:
@@ -172,12 +211,15 @@ def _record_history(branch, pr, result, plan):
 
     # The branch (and therefore the PR) is rolling: collapse any previous entries
     # for this same PR into one cumulative record instead of appending duplicates.
+    # When we reset the branch to latest main (fresh_base), old PR contents are
+    # discarded, so history must reflect only what is actually on the branch now.
     prev = {"pages": [], "files": [], "fixes": []}
-    for h in history:
-        if h.get("pr") == prn and h.get("branch") == branch:
-            prev["pages"] = sorted(set(prev["pages"]) | set(h.get("pages") or []))
-            prev["files"] = sorted(set(prev["files"]) | set(h.get("files") or []))
-            prev["fixes"] = _merge_fixes(prev["fixes"], h.get("fixes"))
+    if not fresh_base:
+        for h in history:
+            if h.get("pr") == prn and h.get("branch") == branch:
+                prev["pages"] = sorted(set(prev["pages"]) | set(h.get("pages") or []))
+                prev["files"] = sorted(set(prev["files"]) | set(h.get("files") or []))
+                prev["fixes"] = _merge_fixes(prev["fixes"], h.get("fixes"))
     history = [h for h in history if not (h.get("pr") == prn and h.get("branch") == branch)]
 
     entry = {
@@ -221,21 +263,22 @@ def run(dry_run: bool = False) -> int:
     print(f"Cloning {SITE_REPO}@{BASE_BRANCH} ...")
     clone_site(site_root, token)
 
-    # Base the rolling branch on its remote tip if it already exists, so the
-    # new commit fast-forwards (no force-push, no lost review comments).
+    # Always base the rolling branch on latest main. This prevents stale,
+    # conflicting PR snapshots (the PR #10/#13/#14 problem). We still reuse the
+    # same open PR object, but the branch content is rebuilt from main.
     fetched = _run(["git", "fetch", "--depth", "1", "origin", BRANCH], cwd=site_root, check=False)
-    reused = fetched.returncode == 0
-    if reused:
-        print(f"Reusing existing branch {BRANCH}")
-        _run(["git", "checkout", "-B", BRANCH, "FETCH_HEAD"], cwd=site_root)
-    else:
-        _run(["git", "checkout", "-b", BRANCH], cwd=site_root)
+    remote_branch_exists = fetched.returncode == 0
+    if remote_branch_exists:
+        print(f"Rebuilding {BRANCH} from latest {BASE_BRANCH} (discarding stale branch tip)")
+    _run(["git", "checkout", "-B", BRANCH, f"origin/{BASE_BRANCH}"], cwd=site_root)
 
+    plan, guard_skipped = _filter_plan(plan)
     result = fixes.apply_plan(site_root, plan)
+    result["skipped"] = list(result.get("skipped") or []) + guard_skipped
     print(f"Applied {sum(len(a['changes']) for a in result['applied'])} changes "
           f"across {len(result['files_changed'])} files; skipped {len(result['skipped'])}.")
     if not result["applied"]:
-        print("Nothing new applied this run (rolling branch already up to date).")
+        print("Nothing safe to apply after guardrails.")
 
     if dry_run:
         print("DRY RUN — not committing/pushing. Changed files:")
@@ -257,8 +300,9 @@ def run(dry_run: bool = False) -> int:
     else:
         print("Skipping commit/push — branch unchanged.")
 
-    # Only reuse the existing PR if we actually based on its branch.
-    pr = existing if reused else None
+    # Reuse the existing open PR when present; branch is always rebuilt from
+    # latest main so the PR stays mergeable and never carries stale commits.
+    pr = existing
     if not pr:
         if not result["applied"]:
             print("No existing PR and nothing to open one for — exit.")
@@ -272,10 +316,10 @@ def run(dry_run: bool = False) -> int:
         except requests.RequestException:
             pass
     else:
-        print(f"Updated existing PR #{pr['number']}: {pr['html_url']}")
+        print(f"Reusing PR #{pr['number']}: {pr['html_url']} (branch rebuilt from main)")
 
     # One cumulative entry per rolling PR (also collapses earlier duplicate rows).
-    entry = _record_history(BRANCH, pr, result, plan)
+    entry = _record_history(BRANCH, pr, result, plan, fresh_base=True)
     print(f"Recorded in fixes_history.json (status={entry['status']}).")
 
     if existing is not None:
