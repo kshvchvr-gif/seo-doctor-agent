@@ -1,7 +1,7 @@
 🔄 Token Guard — 1 token(s) refreshed
 
 TOKEN GUARD — weekly OAuth check
-Checked: 2026-11-30T14:40:18Z
+Checked: 2026-12-07T14:22:17Z
 Refreshed: 1 · Need action: 0 · Healthy: 2 · Not configured: 4
 
 ✅ Facebook + Instagram   ok              —
