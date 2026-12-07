@@ -2266,7 +2266,7 @@
     "pr": 14,
     "url": "https://github.com/kshvchvr-gif/krishnbhakti-web/pull/14",
     "branch": "seo-autofix",
-    "status": "open",
+    "status": "closed",
     "pages": [
       "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins",
       "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering",
@@ -2403,6 +2403,7 @@
         ]
       }
     ],
-    "direction": "pending"
+    "direction": "pending",
+    "close_reason": "Stale 06 Dec auto-fix snapshot; CONFLICTING/DIRTY. Would overwrite verified Batch 2/3 titles (incl. 6.12) and change gita-gpt/homepage metadata. Closed; revisit useful items in Batch 4 after Batch 3 GSC verification (~11-13 Dec)."
   }
 ]
