@@ -89,9 +89,15 @@ def get_embeddings_with_cache(pages: list) -> dict:
 def run():
     print("1/8 Fetching Search Console data...")
     query_rows = gsc_client.fetch_query_data()
-    total_clicks = sum(r["clicks"] for r in query_rows)
-    total_impressions = sum(r["impressions"] for r in query_rows)
-    print(f"   {len(query_rows)} query/page rows, {total_clicks} clicks, {total_impressions} impressions")
+    # Site-wide totals must come from page-level rows. Query-dimension data omits
+    # anonymised low-volume queries, so summing query_rows badly undercounts the
+    # real totals (2026-12-13 report: 18 clicks/90d vs 112 clicks in the last
+    # 28d). Page-level rows include those impressions.
+    page_rows = gsc_client.fetch_page_data()
+    total_clicks = sum(r["clicks"] for r in page_rows)
+    total_impressions = sum(r["impressions"] for r in page_rows)
+    print(f"   {len(query_rows)} query/page rows; {len(page_rows)} pages, "
+          f"{total_clicks} clicks, {total_impressions} impressions")
 
     print("2/8 Fetching GA4 traffic sources...")
     traffic_sources = ga4_client.fetch_traffic_sources()
