@@ -2420,5 +2420,58 @@
     ],
     "direction": "pending",
     "close_reason": "Stale 06 Dec auto-fix snapshot; CONFLICTING/DIRTY. Would overwrite verified Batch 2/3 titles (incl. 6.12) and change gita-gpt/homepage metadata. Closed; revisit useful items in Batch 4 after Batch 3 GSC verification (~11-13 Dec)."
+  },
+  {
+    "date": "2026-12-13",
+    "pr": 15,
+    "url": "https://github.com/kshvchvr-gif/krishnbhakti-web/pull/15",
+    "branch": "seo-titles-batch4",
+    "status": "merged",
+    "merged_at": "2026-12-13T17:40:22Z",
+    "merge_commit_sha": "d9bc8be3bc6d2dd31f7210d2bcc676c5bfb6e16c",
+    "pages": [
+      "https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en",
+      "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you"
+    ],
+    "files": [
+      "english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en.html",
+      "english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you.html"
+    ],
+    "fixes": [
+      {
+        "file": "english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en.html",
+        "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 2.48: Yogastha Kuru Karmani Explained",
+            "new": "Bhagavad Gita 2.48: Yogastha Kuru Karmani Meaning & Equanimity"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "Detailed commentary on Bhagavad Gita Chapter 2 Verse 48. Learn the art of working with equanimity and detachment from results.",
+            "new": "Discover Bhagavad Gita 2.48: Yogastha Kuru Karmani. Learn the true meaning of equanimity, detachment from results, and how to practice Karma Yoga today."
+          }
+        ]
+      },
+      {
+        "file": "english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you.html",
+        "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 6.6: Atmana Sargo Jitah — Mind Is Your Friend",
+            "new": "Bhagavad Gita 6.6: Atmana Sargo Jitah Meaning & Mind Control"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "Atmana sargo jitah meaning: for one who has conquered the mind, the mind is the best friend; for one who hasn't, it is the enemy. Gita 6.6 explained.",
+            "new": "Discover Bhagavad Gita 6.6 meaning of Atmana Sargo Jitah. Learn how a controlled mind becomes your best friend and an uncontrolled mind becomes your enemy."
+          }
+        ]
+      }
+    ],
+    "direction": "pending",
+    "notes": "Batch 4 metadata-only. 2.48 used 'Equanimity' instead of report's 'Secrets' (body never says secrets). 6.6 kept existing Atmana Sargo Jitah phrase already present on page. Skipped content-rebuild/protected pages."
   }
 ]
