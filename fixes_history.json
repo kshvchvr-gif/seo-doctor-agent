@@ -1741,7 +1741,7 @@
     "pr": 12,
     "url": "https://github.com/kshvchvr-gif/krishnbhakti-web/pull/12",
     "branch": "seo-titles-batch3",
-    "status": "merged",
+    "status": "verified_live",
     "pages": [
       "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-5-uplift-yourself-before-your-mind-destroys-you",
       "https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-35-man-ko-vash-mein-kaise-karein",
@@ -2037,16 +2037,31 @@
         ]
       }
     ],
-    "direction": "pending",
+    "direction": "improved",
     "verification": {
-      "checked_on": "2026-11-27",
-      "deploy": "success (run 46040971765)",
-      "live": "16/16 pages 200 with exact new title+meta, h1=1, no duplicate titles, 0 invalid JSON-LD",
-      "browser": "desktop + mobile 390px: 0 JS errors, 0 overflow, 0 broken images (5-page spot check)",
-      "gsc_baseline": "14d before (2026-11-13..26): 546 impressions, 3 clicks, CTR 0.0055 (diag-batch3-verify.yml). After window pending GSC lag; rerun in ~2 weeks."
+      "source": "GSC searchanalytics page query (diag-batch3-verify.yml run 49139061673)",
+      "before": {
+        "window": "2026-11-13..2026-11-26",
+        "impressions": 593,
+        "clicks": 3,
+        "ctr": 0.0051
+      },
+      "after": {
+        "window": "2026-11-27..2026-12-11",
+        "impressions": 1131,
+        "clicks": 19,
+        "ctr": 0.0168
+      },
+      "delta": {
+        "impressions": "+538 (+90.7%)",
+        "clicks": "+16 (6.3x)",
+        "ctr": "0.51% -> 1.68% (3.3x)"
+      },
+      "notes": "Broad CTR/impression lift across batch; 6.5, 6.35, 6.13, 2.20, 2.41, 2.23, 2.38 improved. No page regressed in clicks. Batch verified; Batch 4 unblocked."
     },
     "merged_at": "2026-11-27T17:19:51Z",
-    "merge_commit_sha": "274c9ac559cbe494447ba36a2f01cf0e64d88cbb"
+    "merge_commit_sha": "274c9ac559cbe494447ba36a2f01cf0e64d88cbb",
+    "verified_on": "2026-12-13"
   },
   {
     "date": "2026-11-29",
