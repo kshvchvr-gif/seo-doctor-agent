@@ -293,10 +293,28 @@ def run(dry_run: bool = False) -> int:
         _run(["git", "add", "-A"], cwd=site_root)
         _run(["git", "commit", "-m", f"SEO auto-fix {datetime.date.today().isoformat()}: "
                                      f"{len(result['files_changed'])} file(s)"], cwd=site_root)
+        # Read the real remote tip so --force-with-lease has an explicit expected
+        # value. `git fetch origin <branch>` only writes FETCH_HEAD in a shallow
+        # clone — it does NOT create refs/remotes/origin/<branch>, which makes a
+        # bare --force-with-lease fail with "stale info" (PR push bug 2026-12-13).
+        ls = _run(["git", "ls-remote", "origin", f"refs/heads/{BRANCH}"],
+                  cwd=site_root, check=False)
+        remote_sha = ""
+        if ls.returncode == 0 and ls.stdout.strip():
+            remote_sha = ls.stdout.split()[0]
+
         push = _run(["git", "push", "origin", BRANCH], cwd=site_root, check=False)
         if push.returncode != 0:
-            print("Plain push rejected, retrying with --force-with-lease ...")
-            _run(["git", "push", "origin", BRANCH, "--force-with-lease"], cwd=site_root)
+            print("Plain push rejected, retrying with explicit --force-with-lease ...")
+            if push.stderr:
+                print(push.stderr.strip()[:500])
+            lease = (f"--force-with-lease=refs/heads/{BRANCH}:{remote_sha}"
+                     if remote_sha else "--force")
+            force = _run(["git", "push", "origin", BRANCH, lease],
+                         cwd=site_root, check=False)
+            if force.returncode != 0:
+                print(force.stderr.strip()[:800] if force.stderr else "force push failed")
+                raise RuntimeError(f"Could not push {BRANCH} to {SITE_REPO}")
     else:
         print("Skipping commit/push — branch unchanged.")
 
