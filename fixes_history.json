@@ -1741,7 +1741,7 @@
     "pr": 12,
     "url": "https://github.com/kshvchvr-gif/krishnbhakti-web/pull/12",
     "branch": "seo-titles-batch3",
-    "status": "verified_live",
+    "status": "merged",
     "pages": [
       "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-5-uplift-yourself-before-your-mind-destroys-you",
       "https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-35-man-ko-vash-mein-kaise-karein",
@@ -2419,7 +2419,9 @@
       }
     ],
     "direction": "pending",
-    "close_reason": "Stale 06 Dec auto-fix snapshot; CONFLICTING/DIRTY. Would overwrite verified Batch 2/3 titles (incl. 6.12) and change gita-gpt/homepage metadata. Closed; revisit useful items in Batch 4 after Batch 3 GSC verification (~11-13 Dec)."
+    "close_reason": "Stale 06 Dec auto-fix snapshot; CONFLICTING/DIRTY. Would overwrite verified Batch 2/3 titles (incl. 6.12) and change gita-gpt/homepage metadata. Closed; revisit useful items in Batch 4 after Batch 3 GSC verification (~11-13 Dec).",
+    "merged_at": null,
+    "merge_commit_sha": null
   },
   {
     "date": "2026-12-13",
