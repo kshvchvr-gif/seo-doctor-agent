@@ -1,9 +1,9 @@
-# 🏥 Website Health Report — 2026-12-17
+# 🏥 Website Health Report — 2026-12-18
 
 ## Status
 - Overall: **🟢 OK**
 - Pages checked: **80**
-- SSL certificate: **46 days** left
+- SSL certificate: **45 days** left
 
 ## Availability (critical URLs)
 | URL | Status |
