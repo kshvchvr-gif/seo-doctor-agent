@@ -1,47 +1,64 @@
 {
   "fixes": [
     {
-      "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you",
-      "file": "english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you.html",
-      "meta_description": "Explore Bhagavad Gita 6.6 meaning of Atmana Sargo Jitah in Hindi and English. Discover how a controlled mind saves you and an uncontrolled mind destroys.",
-      "image_alt": "Bhagavad Gita 6.6 Atmana Sargo Jitah meaning illustrating mind control as a friend or enemy",
+      "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en",
+      "file": "english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en.html",
+      "meta_description": "Discover Bhagavad Gita 2.48 Yogastha Kuru Karmani. Learn the true meaning of equanimity, detachment from results, and how to practice Karma Yoga daily.",
+      "image_alt": "Bhagavad Gita 2.48 Yogastha Kuru Karmani meaning and equanimity in Karma Yoga",
       "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     },
     {
-      "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en",
-      "file": "english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en.html",
-      "image_alt": "Bhagavad Gita 2.48 Yogastha Kuru Karmani meaning and equanimity in Karma Yoga",
+      "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you",
+      "file": "english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you.html",
+      "meta_description": "Discover the true meaning of Bhagavad Gita 6.6 and Atmana Sargo Jitah. Learn how a controlled mind becomes your greatest friend and saves you.",
+      "image_alt": "Bhagavad Gita 6.6 verse illustration on conquering the mind and Atmana Sargo Jitah meaning",
       "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     },
     {
       "url": "https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-6-verse-34-hindi",
       "file": "hindi-blogs/bhagavad-gita-chapter-6-verse-34-hindi.html",
-      "title": "गीता 6.34: मन को वश में कैसे करें? अर्जुन का प्रश्न और उपाय",
-      "meta_description": "मन चंचल है और वायु की तरह बेकाबू है - गीता 6.34 में अर्जुन का यही प्रश्न है। जानिए मन को वश में करने का उपाय, श्री कृष्ण का संदेश और शांति पाने का मार्ग।",
-      "image_alt": "गीता 6.34 श्लोक का चित्रण जिसमें अर्जुन कृष्ण से मन को वश में करने का उपाय पूछ रहे हैं",
+      "title": "गीता 6.34: मन को वश में कैसे करें? जानिए अर्जुन का प्रश्न",
+      "meta_description": "मन चंचल और वायु की तरह बेकाबू है - गीता 6.34 में अर्जुन का यह प्रश्न हम सबका है। जानिए मन को वश में करने और मानसिक शांति पाने का अचूक मार्ग।",
+      "image_alt": "गीता 6.34 के अनुसार चंचल मन को वश में कैसे करें दर्शाती हुई चित्रकारी",
       "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     },
     {
       "url": "https://krishnbhakti.com/gita-gpt",
       "file": "gita-gpt.html",
-      "title": "Gita GPT: Ask Bhagavad Gita Questions & Get AI Wisdom Free",
-      "image_alt": "Gita GPT interface showing Bhagavad Gita wisdom answers in Hindi and English",
+      "title": "Gita GPT Free: Ask Krishna Questions & Get Bhagavad Gita Answers",
+      "image_alt": "Gita GPT interface showing Bhagavad Gita wisdom and answers in Hindi and English",
       "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     },
     {
       "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins",
       "file": "english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins.html",
-      "title": "Bhagavad Gita 6.12 Meaning: How Meditation Begins (BG 6.12)",
-      "meta_description": "Read Bhagavad Gita 6.12 meaning, Sanskrit shloka, and translation. Krishna explains the 4 steps of meditation: sit still, focus the mind, and purify the self.",
-      "image_alt": "Bhagavad Gita 6.12 shloka showing seated meditation posture and focusing the mind",
-      "reason": "AI treatment (gemini:gemini-3.8-flash)"
+      "title": "Bhagavad Gita 6.12: How to Meditate, Sit & Control the Mind",
+      "meta_description": "Learn Bhagavad Gita 6.12 meaning. Discover simple steps for meditation: sit steady, make the mind one-pointed, control the senses, and purify the self.",
+      "image_alt": "Bhagavad Gita 6.12 verse illustration showing meditation, steady posture, and mind control",
+      "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
+    },
+    {
+      "url": "https://krishnbhakti.com/hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai",
+      "file": "hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai.html",
+      "title": "गीता 6.23: संयोग-वियोग का अर्थ और दुख से वियोग ही योग है",
+      "meta_description": "संयोग और वियोग का अर्थ क्या है? भगवद गीता 6.23 के अनुसार दुख के संयोग का टूटना ही असली योग है, जिसे दृढ़ निश्चय और बिना हताशा के साधा जाता है।",
+      "image_alt": "भगवद गीता 6.23 श्लोक - दुख से संयोग का वियोग और योग की परिभाषा",
+      "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     },
     {
       "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering",
       "file": "english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering.html",
-      "title": "Bhagavad Gita 6.17: Yuktahara Viharasya for Balanced Living",
-      "meta_description": "Discover Bhagavad Gita 6.17 meaning. Learn how Krishna's formula of yuktahara viharasya—balanced eating, rest, work, and sleep—ends all suffering.",
-      "image_alt": "Bhagavad Gita 6 17 Yuktahara Viharasya balance in eating rest work and sleep",
+      "title": "Yuktahara Viharasya: Bhagavad Gita 6.17 Meaning on Balance",
+      "meta_description": "Discover Bhagavad Gita 6.17 meaning. Krishna explains how yuktahara viharasya — balanced eating, rest, work, and sleep — ends all suffering.",
+      "image_alt": "Bhagavad Gita 6.17 illustration showing balanced eating, rest, work and sleep for Yuktahara Viharasya",
+      "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
+    },
+    {
+      "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop",
+      "file": "english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop.html",
+      "title": "Bhagavad Gita 6.38: Dealing with Spiritual Failure & Wandering Mind",
+      "meta_description": "Does your mind wander during meditation? Explore Bhagavad Gita 6.38 to understand why spiritual setbacks are not failures but steps on the journey.",
+      "image_alt": "Bhagavad Gita 6.38 illustration showing Krishna and Arjuna discussing spiritual failure and meditation",
       "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     }
   ]

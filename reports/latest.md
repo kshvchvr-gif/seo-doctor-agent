@@ -1,11 +1,11 @@
-# 🩺 SEO Doctor Report — 2026-12-14
+# 🩺 SEO Doctor Report — 2026-12-20
 
 ## Executive Diagnosis
-- Total clicks (last 90d): **208**
-- Total impressions (last 90d): **17895**
-- Overall CTR: **1.16%**
-- Traffic (28d vs prior 28d): clicks +66, impressions +5047 ↗
-- Priority pages: **15**
+- Total clicks (last 90d): **227**
+- Total impressions (last 90d): **19297**
+- Overall CTR: **1.18%**
+- Traffic (28d vs prior 28d): clicks +79, impressions +6276 ↗
+- Priority pages: **14**
 - Content-gap opportunities: **4**
 - Technical flags: **117** across **5** issue types
 
@@ -23,16 +23,16 @@
 ## Traffic Sources (last 28 days, GA4)
 | Source | Sessions | Users |
 |---|---:|---:|
-| (direct) / (none) | 189 | 187 |
-| google / organic | 149 | 120 |
-| Pinterest / organic | 11 | 1 |
-| facebook.com / referral | 11 | 11 |
-| bing / organic | 5 | 5 |
+| (direct) / (none) | 233 | 228 |
+| google / organic | 155 | 125 |
+| Pinterest / organic | 6 | 1 |
+| facebook.com / referral | 5 | 5 |
+| bing / organic | 4 | 4 |
 | m.facebook.com / referral | 4 | 4 |
+| (not set) | 3 | 3 |
 | chatgpt.com / ai-assistant | 3 | 3 |
-| (not set) | 1 | 1 |
+| medium.com / referral | 2 | 1 |
 | duckduckgo / organic | 1 | 1 |
-| gemini.google.com / ai-assistant | 1 | 1 |
 
 ## 📉 Traffic Movement — period-over-period
 
@@ -41,41 +41,41 @@
 
 ### Window: last 28d vs previous 28d
 
-* Current: 2026-11-14 → 2026-12-12 | Previous: 2026-10-16 → 2026-11-13
+* Current: 2026-11-20 → 2026-12-18 | Previous: 2026-10-22 → 2026-11-19
 
 | Metric | Current | Previous | Change |
 |---|---:|---:|---:|
-| Clicks | 117 | 51 | +66 |
-| Impressions | 9692 | 4645 | +5047 |
-| CTR | 1.21% | 1.10% | ±0% |
-| Avg position | 9.1 | 8.6 | +0.5 |
-| GA4 sessions | 356 | 186 | +170 |
+| Clicks | 133 | 54 | +79 |
+| Impressions | 10980 | 4704 | +6276 |
+| CTR | 1.21% | 1.15% | ±0% |
+| Avg position | 8.7 | 8.8 | -0.1 |
+| GA4 sessions | 422 | 187 | +235 |
 
 **Declining pages (biggest drops first):**
 
 | Page | Clicks Δ | Impressions Δ | Position Δ | Likely cause |
 |---|---:|---:|---:|---|
-| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-2-verse-18-hindi | -3 | -29 | -0.7 | Search demand fell while ranking held — likely seasonality or a shift in query i |
-| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-12-atma-ki-amarta | -2 | -11 | -0.2 | Mixed movement — more than one metric moved; needs manual review rather than a s |
+| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-2-verse-18-hindi | -3 | -31 | +0.6 | Search demand fell while ranking held — likely seasonality or a shift in query i |
+| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-12-atma-ki-amarta | -2 | +3 | -0.3 | Snippet/CTR loss — the page is shown as often as before but fewer people click ( |
 | https://krishnbhakti.com/english-blogs/bhagavad-gita-2-21-english | -1 | -76 | -3.2 | Mixed movement — more than one metric moved; needs manual review rather than a s |
-| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-17-atma-amarta-hindi | -1 | -53 | +1.7 | Mixed movement — more than one metric moved; needs manual review rather than a s |
-| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-7-28-man-ki-shanti-ka-marg | -1 | -47 | +1.0 | Search demand fell while ranking held — likely seasonality or a shift in query i |
+| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-17-atma-amarta-hindi | -1 | -46 | +0.7 | Search demand fell while ranking held — likely seasonality or a shift in query i |
+| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-21-hindi | -1 | -37 | n/a | Page lost all impressions — possible deindexing, removal, or a crawl/technical p |
 
 **Top declines — the 5 answers each:**
 
 #### 1. https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-2-verse-18-hindi
-1. **Kya badla (what changed):** clicks -3, impressions -29, CTR -8%, position -0.7.
+1. **Kya badla (what changed):** clicks -3, impressions -31, CTR -8%, position +0.6.
 2. **Kaunse pages/queries:** page `https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-2-verse-18-hindi`
 3. **Likely cause:** Search demand fell while ranking held — likely seasonality or a shift in query interest, not a page-quality problem.
-4. **Evidence:** position stable (7.9 -> 7.2), impressions 37 -> 8 (-78%)
+4. **Evidence:** position stable (7.8 -> 8.4), impressions 40 -> 9 (-78%)
 5. **Next action:** Do not rewrite the page for a one-window demand dip. Confirm with Google Trends; keep the page, revisit after 2-3 runs.
 
 #### 2. https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-12-atma-ki-amarta
-1. **Kya badla (what changed):** clicks -2, impressions -11, CTR -2%, position -0.2.
+1. **Kya badla (what changed):** clicks -2, impressions +3, CTR -3%, position -0.3.
 2. **Kaunse pages/queries:** page `https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-12-atma-ki-amarta`
-3. **Likely cause:** Mixed movement — more than one metric moved; needs manual review rather than a single fix.
-4. **Evidence:** clicks 2 -> 0, impressions 93 -> 82, position 7.193548387096774 -> 6.963414634146342
-5. **Next action:** Read the query-level rows for this page in Search Console before changing anything.
+3. **Likely cause:** Snippet/CTR loss — the page is shown as often as before but fewer people click (title/meta no longer matches intent, or a richer SERP result took the click).
+4. **Evidence:** impressions 78 -> 81, CTR 2.56% -> 0.00% (-2.56%)
+5. **Next action:** Rewrite title/meta description for the top queries of this page (AI treatment in this report has exact suggestions).
 
 #### 3. https://krishnbhakti.com/english-blogs/bhagavad-gita-2-21-english
 1. **Kya badla (what changed):** clicks -1, impressions -76, CTR -1%, position -3.2.
@@ -88,306 +88,278 @@
 
 | Page | Clicks Δ | Impressions Δ | Position Δ |
 |---|---:|---:|---:|
-| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-20-immortality-of-soul-english | +8 | +173 | -1.5 |
-| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-7-24-nirakar-sakar-bramh | +6 | +564 | +0.1 |
-| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-41-the-secret-of-focused-mind | +5 | +122 | +7.8 |
-| https://krishnbhakti.com/english-blogs/bhagavad-gita-7-5-understanding-superior-nature | +4 | +123 | +2.2 |
-| https://krishnbhakti.com/english-blogs/bhagavad-gita-chapter-2-verse-9-english | +4 | +4 | +1.7 |
+| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-20-immortality-of-soul-english | +8 | +162 | -0.6 |
+| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-7-24-nirakar-sakar-bramh | +6 | +828 | -0.1 |
+| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-41-the-secret-of-focused-mind | +5 | +113 | -4.1 |
+| https://krishnbhakti.com/gita-gpt | +5 | +51 | -5.0 |
+| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en | +4 | +355 | n/a |
 
 **Declining queries:**
 
 | Query | Clicks Δ | Impressions Δ |
 |---|---:|---:|
-| `man ko kabu kaise kare bhagwat geeta` | -1 | +10 |
-| `bhakti website` | +0 | -15 |
-| `bhagavad gita 6.6` | +0 | -15 |
-| `bhagavad gita 6.12` | +0 | -11 |
-| `"bhagavad gita"` | +0 | -10 |
+| `man ko kabu kaise kare bhagwat geeta` | -1 | -3 |
+| `6.17` | +0 | -22 |
+| `bhagavad gita 6.6` | +0 | -12 |
+| `bhagavad gita 6.12` | +0 | -8 |
+| `bhagavad gita 6.38` | +0 | -8 |
 
 ### Window: last 7d vs previous 7d
 
-* Current: 2026-12-05 → 2026-12-12 | Previous: 2026-11-27 → 2026-12-04
+* Current: 2026-12-11 → 2026-12-18 | Previous: 2026-12-03 → 2026-12-10
 
 | Metric | Current | Previous | Change |
 |---|---:|---:|---:|
-| Clicks | 37 | 53 | -16 |
-| Impressions | 3407 | 3782 | -375 |
-| CTR | 1.09% | 1.40% | ±0% |
-| Avg position | 9.0 | 9.5 | -0.4 |
-| GA4 sessions | 149 | 115 | +34 |
+| Clicks | 33 | 44 | -11 |
+| Impressions | 2786 | 3506 | -720 |
+| CTR | 1.18% | 1.25% | ±0% |
+| Avg position | 7.7 | 9.0 | -1.3 |
+| GA4 sessions | 116 | 155 | -39 |
 
 **Declining pages (biggest drops first):**
 
 | Page | Clicks Δ | Impressions Δ | Position Δ | Likely cause |
 |---|---:|---:|---:|---|
-| https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you | -3 | +4 | -1.0 | Snippet/CTR loss — the page is shown as often as before but fewer people click ( |
-| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en | -2 | -33 | -1.9 | Mixed movement — more than one metric moved; needs manual review rather than a s |
-| https://krishnbhakti.com/english-blogs/bhagavad-gita-7-14-how-to-overcome-maya | -2 | -17 | +3.2 | Ranking drop — average position slipped, so the page is shown lower and earns fe |
-| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-38-mind-distraction | -2 | -12 | +0.9 | Search demand fell while ranking held — likely seasonality or a shift in query i |
-| https://krishnbhakti.com/english-blogs/bhagavad-gita-chapter-2-verse-14-dealing-with-ups-and-downs | -2 | -7 | -10.0 | Mixed movement — more than one metric moved; needs manual review rather than a s |
+| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-20-immortality-of-soul-english | -4 | -51 | -1.8 | Mixed movement — more than one metric moved; needs manual review rather than a s |
+| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-23-soul-immortality-english | -2 | -13 | -9.5 | Mixed movement — more than one metric moved; needs manual review rather than a s |
+| https://krishnbhakti.com/english-blogs/gita-shloka-stop-blaming-god-bhagavad-gita-responsibility | -2 | -3 | +0.8 | Mixed movement — more than one metric moved; needs manual review rather than a s |
+| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-51-english-blog | -2 | -1 | -6.3 | Mixed movement — more than one metric moved; needs manual review rather than a s |
+| https://krishnbhakti.com/english-blogs/bhagavad-gita-chapter-2-verse-9-english | -2 | +8 | +2.3 | Snippet/CTR loss — the page is shown as often as before but fewer people click ( |
 
 **Top declines — the 5 answers each:**
 
-#### 1. https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you
-1. **Kya badla (what changed):** clicks -3, impressions +4, CTR -5%, position -1.0.
-2. **Kaunse pages/queries:** page `https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you`
-   - query `atmana sargo jitah meaning in hindi` — impressions -4, position 3.0 → 5.8
-3. **Likely cause:** Snippet/CTR loss — the page is shown as often as before but fewer people click (title/meta no longer matches intent, or a richer SERP result took the click).
-4. **Evidence:** impressions 58 -> 62, CTR 5.17% -> 0.00% (-5.17%)
-5. **Next action:** Rewrite title/meta description for the top queries of this page (AI treatment in this report has exact suggestions).
-
-#### 2. https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en
-1. **Kya badla (what changed):** clicks -2, impressions -33, CTR -1%, position -1.9.
-2. **Kaunse pages/queries:** page `https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en`
-   - query `yogastha kuru karmani` — impressions -24, position 9.4 → 8.9
-   - query `योगस्थ कुरु कर्माणि meaning in english` — impressions -5, position 7.5 → 8.0
+#### 1. https://krishnbhakti.com/english-blogs/bhagavad-gita-2-20-immortality-of-soul-english
+1. **Kya badla (what changed):** clicks -4, impressions -51, CTR -2%, position -1.8.
+2. **Kaunse pages/queries:** page `https://krishnbhakti.com/english-blogs/bhagavad-gita-2-20-immortality-of-soul-english`
+   - query `the soul bhagavad gita` — impressions -9, position 22.6 → 18.0
 3. **Likely cause:** Mixed movement — more than one metric moved; needs manual review rather than a single fix.
-4. **Evidence:** clicks 2 -> 0, impressions 170 -> 137, position 11.66470588235294 -> 9.744525547445255
+4. **Evidence:** clicks 6 -> 2, impressions 95 -> 44, position 10.715789473684211 -> 8.90909090909091
 5. **Next action:** Read the query-level rows for this page in Search Console before changing anything.
 
-#### 3. https://krishnbhakti.com/english-blogs/bhagavad-gita-7-14-how-to-overcome-maya
-1. **Kya badla (what changed):** clicks -2, impressions -17, CTR -3%, position +3.2.
-2. **Kaunse pages/queries:** page `https://krishnbhakti.com/english-blogs/bhagavad-gita-7-14-how-to-overcome-maya`
-3. **Likely cause:** Ranking drop — average position slipped, so the page is shown lower and earns fewer impressions/clicks.
-4. **Evidence:** position 7.4 -> 10.6 (+3.2), impressions 58 -> 41 (-17)
-5. **Next action:** Deepen the content, add internal links pointing here (see link suggestions), and re-check next run before rewriting titles.
+#### 2. https://krishnbhakti.com/english-blogs/bhagavad-gita-2-23-soul-immortality-english
+1. **Kya badla (what changed):** clicks -2, impressions -13, CTR -6%, position -9.5.
+2. **Kaunse pages/queries:** page `https://krishnbhakti.com/english-blogs/bhagavad-gita-2-23-soul-immortality-english`
+3. **Likely cause:** Mixed movement — more than one metric moved; needs manual review rather than a single fix.
+4. **Evidence:** clicks 2 -> 0, impressions 33 -> 20, position 17.818181818181817 -> 8.35
+5. **Next action:** Read the query-level rows for this page in Search Console before changing anything.
+
+#### 3. https://krishnbhakti.com/english-blogs/gita-shloka-stop-blaming-god-bhagavad-gita-responsibility
+1. **Kya badla (what changed):** clicks -2, impressions -3, CTR -14%, position +0.8.
+2. **Kaunse pages/queries:** page `https://krishnbhakti.com/english-blogs/gita-shloka-stop-blaming-god-bhagavad-gita-responsibility`
+3. **Likely cause:** Mixed movement — more than one metric moved; needs manual review rather than a single fix.
+4. **Evidence:** clicks 2 -> 0, impressions 14 -> 11, position 4.642857142857142 -> 5.454545454545454
+5. **Next action:** Read the query-level rows for this page in Search Console before changing anything.
 
 **Rising pages (keep doing whatever changed):**
 
 | Page | Clicks Δ | Impressions Δ | Position Δ |
 |---|---:|---:|---:|
-| https://krishnbhakti.com/english-blogs/bhagavad-gita-chapter-2-verse-34-english | +3 | +61 | +1.2 |
-| https://krishnbhakti.com/gita-gpt | +3 | +8 | -0.8 |
-| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-20-immortality-of-soul-english | +2 | +0 | +2.0 |
-| https://krishnbhakti.com/ | +2 | -5 | +0.9 |
-| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-6-verse-34-hindi | +1 | +117 | +0.3 |
+| https://krishnbhakti.com/english-blogs/bhagavad-gita-7-24-god-formless-or-personal | +2 | +10 | -3.3 |
+| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en | +2 | -69 | -1.0 |
+| https://krishnbhakti.com/hindi-blogs/bhagavad-gita-7-24-nirakar-sakar-sachai | +1 | +28 | +1.0 |
+| https://krishnbhakti.com/english-blogs/bhagavad-gita-2-60-sense-control-english | +1 | +25 | n/a |
+| https://krishnbhakti.com/hindi-blogs/gita-shloka-6-11-dhyan-ke-liye-asan-kaise-lagayen | +1 | +13 | +0.7 |
 
 **Declining queries:**
 
 | Query | Clicks Δ | Impressions Δ |
 |---|---:|---:|
-| `yogastha kuru karmani` | -1 | -24 |
-| `yukta ahara vihara` | -1 | -6 |
-| `atmana sargo jitah meaning in hindi` | -1 | -4 |
-| `bhagavad gita 7.20` | -1 | -1 |
-| `yuktahara viharasya` | +0 | -15 |
+| `the soul bhagavad gita` | -4 | -10 |
+| `gita gpt` | -1 | -6 |
+| `yogastha kuru karmani` | +0 | -38 |
+| `geeta mein bhagwaan ki para prakriti kis se sambandhit hai?` | +0 | -7 |
+| `gita gpt free` | +0 | -5 |
 
 ## 🩺 Treatment Plan — Fix These First
 
-### 1. [https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you)
-- **Diagnosis:** TITLE_WEAK, SNIPPET_LOSS
-- **Estimated lost clicks:** 2.8
-- **Impressions:** 110
-- **Top query evidence:**
-  - `atmana sargo jitah meaning in hindi` — position 7.0, CTR 1.43%, expected ~3.99%
-  - `bhagavad gita 6.6` — position 9.2, CTR 0.00%, expected ~2.40%
-
-#### Exact Prescription
-- **Primary keyword:** bhagavad gita 6.6
-- **Secondary keywords:** atmana sargo jitah meaning in hindi, bhagavad gita 6.6 meaning, mind control bhagavad gita
-- **Recommended title:** Bhagavad Gita 6.6: Atmana Sargo Jitah Meaning & Mind Control
-- **Recommended meta description:** Explore Bhagavad Gita 6.6 meaning of Atmana Sargo Jitah in Hindi and English. Discover how a controlled mind saves you and an uncontrolled mind destroys.
-- **Recommended H1:** Bhagavad Gita 6.6 — The Mind You Control Becomes the Mind That Saves You
-- **Priority:** High
-- **Content changes:**
-  - Add a dedicated H2 heading or clear sub-section explicitly addressing 'Atmana Sargo Jitah Meaning in Hindi' to directly match search intent.
-  - Include a bilingual breakdown of the Sanskrit verse (Bandhur atmatmanas tasya yenatmaivatmana jitah) to serve both English and Hindi-seeking searchers.
-  - Add practical steps on how to begin mind control according to Swami Mukundananda and Srila Prabhupada to improve depth and user engagement.
-- **FAQ questions:**
-  - {'question': 'What is the meaning of Atmana Sargo Jitah in Bhagavad Gita 6.6?', 'answer': 'Atmana Sargo Jitah refers to the conquest of the mind by the self. Bhagavad Gita 6.6 explains that for one who has conquered the mind, it is the best of friends, but for one who has failed to do so, it acts as the greatest enemy.'}
-  - {'question': 'How can I control my restless mind according to Bhagavad Gita 6.6?', 'answer': 'Krishna explains that mind control is a gradual process of conscious direction, observation of thoughts, and anchoring the mind in higher spiritual wisdom rather than reacting to every passing impulse.'}
-- **Schema:** FAQPage and BlogPosting
-- **Image filename:** bhagavad-gita-6-6-mind-control-atmana-sargo-jitah.jpg
-- **Image alt text:** Bhagavad Gita 6.6 Atmana Sargo Jitah meaning illustrating mind control as a friend or enemy
-- **Internal links to add:**
-  - [how to control a restless mind effectively](https://krishnbhakti.com/english-blogs/how-to-control-the-restless-mind-gita-6-35)
-  - [Bhagavad Gita 6.15](https://krishnbhakti.com/english-blogs/bhagavad-gita-chapter-6-verse-15-english)
-- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). Low CTR on 'atmana sargo jitah meaning in hindi' and weak title/snippet optimization can be resolved by targeting the exact Hindi query intent in the content while preserving English readability.
-- **Caution:** Do not remove commentary from revered teachers like Swami Mukundananda and Srila Prabhupada; ensure the added Hindi meaning context integrates smoothly without disrupting the English blog flow.
-
-### 2. [https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en](https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en)
+### 1. [https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en](https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en)
 - **Diagnosis:** SNIPPET_LOSS
-- **Estimated lost clicks:** 2.8
-- **Impressions:** 158
+- **Estimated lost clicks:** 3.2
+- **Impressions:** 172
 - **Top query evidence:**
-  - `yogastha kuru karmani` — position 9.2, CTR 0.63%, expected ~2.40%
+  - `yogastha kuru karmani` — position 9.1, CTR 0.58%, expected ~2.43%
 
 #### Exact Prescription
 - **Primary keyword:** yogastha kuru karmani
-- **Secondary keywords:** bhagavad gita 2.48 meaning, yogastha kuru karmani meaning, samatvam yoga ucyate, karma yoga gita 2.48
+- **Secondary keywords:** Bhagavad Gita 2.48 meaning, equanimity in Bhagavad Gita, Karma Yoga Bhagavad Gita 2.48
 - **Recommended title:** Bhagavad Gita 2.48: Yogastha Kuru Karmani Meaning & Equanimity
-- **Recommended meta description:** Discover Bhagavad Gita 2.48: Yogastha Kuru Karmani. Learn the true meaning of equanimity, detachment from results, and how to practice Karma Yoga today.
-- **Recommended H1:** Bhagavad Gita 2.48: Yogastha Kuru Karmani Meaning and Equanimity
-- **Priority:** High
+- **Recommended meta description:** Discover Bhagavad Gita 2.48 Yogastha Kuru Karmani. Learn the true meaning of equanimity, detachment from results, and how to practice Karma Yoga daily.
+- **Recommended H1:** Bhagavad Gita 2.48: Yogastha Kuru Karmani Meaning & Equanimity
+- **Priority:** Medium
 - **Content changes:**
-  - Refine the H1 to match the primary search intent and exact target terms cleanly without cluttered emojis.
-  - Place the exact Sanskrit verse and direct literal word-for-word translation in a dedicated callout box near the top to reclaim the featured snippet.
-  - Add structured subheadings for 'Sanskrit Shloka & Word-by-Word Meaning', 'The Psychological Trap of Modern Work', and 'How to Practice Yogastha Kuru Karmani Daily'.
+  - Refine the H1 to directly incorporate the primary search query 'Yogastha Kuru Karmani' and match user search intent instead of using a long marketing headline.
+  - Add a dedicated definition block early in the text translating 'Yogastha Kuru Karmani' for improved snippet capture in Search Console.
 - **FAQ questions:**
-  - {'question': 'What is the meaning of Yogastha Kuru Karmani in Bhagavad Gita 2.48?', 'answer': "Yogastha Kuru Karmani means 'perform your duty while established in Yoga'. Lord Krishna instructs Arjuna to act without attachment to success or failure, maintaining mental equilibrium (samatva) amidst all circumstances."}
-  - {'question': 'How does Bhagavad Gita 2.48 help with work anxiety and stress?', 'answer': 'By teaching detachment from the fruits of labor, this verse relieves the constant pressure of future outcomes, allowing professionals and students to focus entirely on sincere execution and present-moment effort.'}
-  - {'question': 'What does Samatvam Yoga Ucyate mean?', 'answer': "Samatvam Yoga Ucyate translates to 'equanimity is called Yoga'. It signifies maintaining a balanced and stable mind through dualities like success and failure, pleasure and pain."}
-- **Schema:** Article, FAQPage
+  - What is the meaning of Yogastha Kuru Karmani in Bhagavad Gita 2.48?
+  - How does Bhagavad Gita 2.48 define equanimity (Samatvam)?
+  - How can I practice Karma Yoga according to verse 2.48?
+- **Schema:** Article and FAQPage Schema
 - **Image filename:** bhagavad-gita-2-48-yogastha-kuru-karmani.jpg
 - **Image alt text:** Bhagavad Gita 2.48 Yogastha Kuru Karmani meaning and equanimity in Karma Yoga
 - **Internal links to add:**
-  - [Bhagavad Gita 2.49 on Buddhi Yoga](https://krishnbhakti.com/english-blogs/bhagavad-gita-2-49-buddhi-yog-english)
-  - [Bhagavad Gita 2.51 on freeing yourself from karmic bondage](https://krishnbhakti.com/english-blogs/bhagavad-gita-2-51-english-blog)
-- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). The page currently ranks at position 9.2 for 'yogastha kuru karmani' with 158 impressions and suffers from snippet loss. Adding clear definition structures and direct answers will capture the snippet and drive CTR up.
-- **Caution:** Do not remove the reflective modern-youth context completely, but make sure the direct scriptural translation appears prominently above the fold to satisfy search intent immediately.
+  - [Bhagavad Gita 2.49](https://krishnbhakti.com/english-blogs/bhagavad-gita-2-49-buddhi-yog-english)
+  - [Bhagavad Gita 2.51](https://krishnbhakti.com/english-blogs/bhagavad-gita-2-51-english-blog)
+- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). Improving exact-match heading alignment and structured definitions will help recover the featured snippet for 'yogastha kuru karmani' where the page currently ranks at position 9.1.
+- **Caution:** Do not delete any of the existing Sanskrit verses or spiritual context to maintain authenticity and depth.
 
-### 3. [https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-38-mind-distraction](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-38-mind-distraction)
-- **Diagnosis:** SNIPPET_LOSS
-- **Estimated lost clicks:** 1.3
-- **Impressions:** 25
+### 2. [https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you)
+- **Diagnosis:** SNIPPET_LOSS, TITLE_WEAK
+- **Estimated lost clicks:** 2.5
+- **Impressions:** 105
 - **Top query evidence:**
-  - `अभ्यास के दौरान मन बार-बार भटकता है। इसका क्या अर्थ है? व्यक्ति ध्यान के योग्य नहीं है अभ्यास असफल हो गया मन का भटकना सामान्य है और उसे वापस लाना अभ्यास का हिस्सा है तुरंत अभ्यास बंद करना चाहिए` — position 5.9, CTR 0.00%, expected ~5.08%
+  - `atmana sargo jitah meaning in hindi` — position 7.1, CTR 1.49%, expected ~3.94%
+  - `bhagavad gita 6.6` — position 9.3, CTR 0.00%, expected ~2.37%
 
 #### Exact Prescription
-- **Primary keyword:** अभ्यास के दौरान मन बार-बार भटकता है। इसका क्या अर्थ है? व्यक्ति ध्यान के योग्य नहीं है अभ्यास असफल हो गया मन का भटकना सामान्य है और उसे वापस लाना अभ्यास का हिस्सा है तुरंत अभ्यास बंद करना चाहिए
-- **Secondary keywords:** None
-- **Recommended title:** भगवद गीता 6.38: ध्यान में मन भटकना क्या असफलता है? जानिए
-- **Recommended meta description:** भगवद गीता 6.38 के अनुसार ध्यान में मन भटकना असफलता नहीं है। जानें कृष्ण ने अर्जुन के डर को कैसे दूर किया और इसका आधुनिक जीवन में क्या अर्थ है।
-- **Recommended H1:** क्या ध्यान में भटकना मतलब 'असफलता' है? कृष्ण का जवाब आपको सुकून देगा 🕉️
-- **Priority:** HIGH
+- **Primary keyword:** bhagavad gita 6.6
+- **Secondary keywords:** atmana sargo jitah meaning in hindi, bhagavad gita 6.6 meaning, how to control the mind gita
+- **Recommended title:** Bhagavad Gita 6.6: Atmana Sargo Jitah Meaning & Mind Control
+- **Recommended meta description:** Discover the true meaning of Bhagavad Gita 6.6 and Atmana Sargo Jitah. Learn how a controlled mind becomes your greatest friend and saves you.
+- **Recommended H1:** Bhagavad Gita 6.6 — The Mind You Control Becomes the Mind That Saves You
+- **Priority:** High
 - **Content changes:**
-  - Add unique depth beyond the direct answer: modern-life application, examples, comparison, or FAQ.
+  - Add a dedicated Hindi-focused H2 section addressing 'Atmana Sargo Jitah Meaning in Hindi' to directly capture search intent and recover snippet placement.
+  - Insert internal links to related Gita articles naturally within the text near mentions of mind control and restlessness.
+  - Refine the subheadings to explicitly include terms related to mind control as taught by Swami Mukundananda and Srila Prabhupada.
 - **FAQ questions:**
-  - None
-- **Schema:** Article + BreadcrumbList where appropriate
+  - {'question': 'What is the meaning of Atmana Sargo Jitah in Bhagavad Gita 6.6?', 'answer': 'Atmana Sargo Jitah refers to the person who has conquered or mastered their own mind, making the mind their best friend rather than an enemy.'}
+  - {'question': 'How does Bhagavad Gita 6.6 explain mind control?', 'answer': 'Krishna explains that for one who has conquered the mind, it is the best of friends, but for one who has failed to control it, it acts like a persistent enemy.'}
+- **Schema:** FAQPage
+- **Image filename:** bhagavad-gita-6-6-mind-control.jpg
+- **Image alt text:** Bhagavad Gita 6.6 verse illustration on conquering the mind and Atmana Sargo Jitah meaning
 - **Internal links to add:**
-  - [भगवद गीता 6.41: ध्यान में विफलता और आध्यात्मिक मार्ग की निरंतरता](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-41-meaning-hindi)
-  - [भगवद गीता 6.40: असफलता का डर और कृष्ण का आश्वासन](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-40-hindi)
-  - [क्या ध्यान में असफलता मिली? गीता 6.44 का अर्थ और समाधान](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-44-hindi)
-- **Why this treatment:** Deterministic fallback used because AI generation was unavailable. Last error: gemini-3.8-flash: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60).
-- **Caution:** Review before publishing; this fallback does not claim search-volume data.
+  - [control a restless mind effectively](https://krishnbhakti.com/english-blogs/how-to-control-the-restless-mind-gita-6-35)
+  - [Bhagavad Gita 6.15](https://krishnbhakti.com/english-blogs/bhagavad-gita-chapter-6-verse-15-english)
+- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). Fixes snippet loss and weak title issues by directly targeting 'atmana sargo jitah meaning in hindi' and 'bhagavad gita 6.6' queries with optimized headings and FAQ markup.
+- **Caution:** Do not alter the spiritual tone or fabricate commentary from commentators not mentioned in the text.
 
-### 4. [https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-6-verse-34-hindi](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-6-verse-34-hindi)
+### 3. [https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-6-verse-34-hindi](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-6-verse-34-hindi)
 - **Diagnosis:** SNIPPET_LOSS
-- **Estimated lost clicks:** 1.1
-- **Impressions:** 46
+- **Estimated lost clicks:** 1.3
+- **Impressions:** 55
 - **Top query evidence:**
   - `मन को वश में कैसे करें गीता` — position 9.3, CTR 0.00%, expected ~2.36%
 
 #### Exact Prescription
 - **Primary keyword:** मन को वश में कैसे करें गीता
-- **Secondary keywords:** गीता 6.34, चंचल मन को शांत कैसे करें, भगवद गीता अध्याय 6 श्लोक 34, अर्जुन का प्रश्न मन की चंचलता
-- **Recommended title:** गीता 6.34: मन को वश में कैसे करें? अर्जुन का प्रश्न और उपाय
-- **Recommended meta description:** मन चंचल है और वायु की तरह बेकाबू है - गीता 6.34 में अर्जुन का यही प्रश्न है। जानिए मन को वश में करने का उपाय, श्री कृष्ण का संदेश और शांति पाने का मार्ग।
-- **Recommended H1:** गीता 6.34: जब मन बेकाबू हो जाए, तो अर्जुन की तरह क्या करें?
+- **Secondary keywords:** गीता 6.34, चंचल मन को कैसे काबू करें, भगवद गीता अध्याय 6 श्लोक 34, मन को शांत करने का उपाय
+- **Recommended title:** गीता 6.34: मन को वश में कैसे करें? जानिए अर्जुन का प्रश्न
+- **Recommended meta description:** मन चंचल और वायु की तरह बेकाबू है - गीता 6.34 में अर्जुन का यह प्रश्न हम सबका है। जानिए मन को वश में करने और मानसिक शांति पाने का अचूक मार्ग।
+- **Recommended H1:** जब मन बेकाबू हो जाए: गीता 6.34 में अर्जुन की तरह क्या करें?
 - **Priority:** High
 - **Content changes:**
-  - Add a direct definition and bold highlight for the primary keyword 'मन को वश में कैसे करें गीता' near the introduction to capture featured snippet intent.
-  - Include a concise bullet-point summary block immediately below the shloka translation mapping out actionable psychological takeaways for restless minds.
-  - Ensure natural contextual integration of links pointing to adjacent verses 6.35 and 6.36 to reduce bounce rate and build topical cluster authority.
+  - Add a direct target keyword placement in the introduction within the first 100 words to match Search Console query intent precisely.
+  - Insert a bolded key takeaway box summarizing Swami Ramprabhupada and Ramsukhdas perspectives explicitly answering how to manage a restless mind.
+  - Add an explicit section heading or subheading titled 'मन को वश में कैसे करें गीता का उपाय' to capture exact-match long-tail search interest.
 - **FAQ questions:**
   - गीता 6.34 में अर्जुन ने कृष्ण से क्या प्रश्न पूछा?
-  - क्या मन को वश में करना सचमुच वायु को रोकने जैसा कठिन है?
-  - चंचल मन को शांत करने के लिए भगवद गीता क्या उपाय बताती है?
-- **Schema:** Article and FAQPage Schema
+  - क्या चंचल मन को वश में करना सचमुच असंभव है?
+  - गीता के अनुसार मन को काबू करने का सही तरीका क्या है?
+- **Schema:** FAQPage and Article Schema
 - **Image filename:** bhagavad-gita-chapter-6-verse-34-hindi-man-ko-vash-mein-kaise-karein.jpg
-- **Image alt text:** गीता 6.34 श्लोक का चित्रण जिसमें अर्जुन कृष्ण से मन को वश में करने का उपाय पूछ रहे हैं
+- **Image alt text:** गीता 6.34 के अनुसार चंचल मन को वश में कैसे करें दर्शाती हुई चित्रकारी
 - **Internal links to add:**
   - [भगवद गीता 6.35](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-35-man-ko-vash-mein-kaise-karein)
-  - [भगवद गीता 6.36](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-36-man-ki-chanchalta-ka-samadhan)
+  - [भगवद गीता 6.36 समाधान](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-36-man-ki-chanchalta-ka-samadhan)
   - [गीता 6.15](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-6-verse-15-hindi)
-- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). The page ranks at position 9.3 for the target query but suffers from a snippet loss. Optimizing the introduction with exact-match phrasing and structured FAQ markup will help secure the featured snippet and improve CTR.
-- **Caution:** Do not alter the spiritual tone or philosophical depth of Swami Ramsukhdas and Srila Prabhupada commentaries while editing.
+- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). The page is ranking on position 9.3 for the exact search query 'मन को वश में कैसे करें गीता' but suffers from snippet loss and 0% CTR. Optimizing the meta description, exact title match, and adding structured FAQs will capture featured snippets and improve click-through rates.
+- **Caution:** Do not alter the spiritual and philosophical tone of Swami Ramasukhdas and Srila Prabhupada commentaries. Avoid mechanical keyword stuffing.
 
-### 5. [https://krishnbhakti.com/gita-gpt](https://krishnbhakti.com/gita-gpt)
+### 4. [https://krishnbhakti.com/gita-gpt](https://krishnbhakti.com/gita-gpt)
 - **Diagnosis:** RANK_LOW, SNIPPET_LOSS
 - **Estimated lost clicks:** 1.0
-- **Impressions:** 69
+- **Impressions:** 66
 - **Top query evidence:**
   - `gita gpt free` — position 8.2, CTR 0.00%, expected ~2.91%
-  - `gita gpt` — position 27.6, CTR 2.86%, expected ~0.50%
+  - `gita gpt` — position 23.7, CTR 3.12%, expected ~0.65%
 
 #### Exact Prescription
 - **Primary keyword:** Gita GPT
-- **Secondary keywords:** गीता GPT, Gita GPT free, Ask Bhagavad Gita online, Bhagavad Gita AI tool
-- **Recommended title:** Gita GPT: Ask Bhagavad Gita Questions & Get AI Wisdom Free
+- **Secondary keywords:** gita gpt free, गीता gpt, bhagavad gita ai, ask gita online
+- **Recommended title:** Gita GPT Free: Ask Krishna Questions & Get Bhagavad Gita Answers
 - **Recommended meta description:** Use free Gita GPT online to ask life questions and receive wisdom-based answers from the Bhagavad Gita in Hindi and English. No signup required.
-- **Recommended H1:** गीता GPT: भगवद् गीता से अपने जीवन के प्रश्न पूछें
+- **Recommended H1:** गीता GPT: भगवद् गीता के ज्ञान से अपने प्रश्नों के उत्तर पाएँ
 - **Priority:** High
 - **Content changes:**
-  - Add explicit introductory text matching the primary search query 'gita gpt free' naturally within the first paragraph to address intent and improve snippet targeting.
-  - Enhance semantic context around how the tool pulls specific shlokas for career, confusion, and duty to resolve the low ranking position.
-  - Ensure clear bilingual sections for users searching in English versus Hindi to capture broader impressions.
+  - Add clear, descriptive UI text above the input box in both Hindi and English to improve intent matching for 'gita gpt free'.
+  - Incorporate conversational bridge text connecting user life struggles directly to relevant verses like Chapter 2 Verse 47 and Verse 49 to reinforce context.
+  - Ensure both Hindi and English prompt examples are explicitly visible on page load so bilingual users immediately understand how to interact with the tool.
 - **FAQ questions:**
   - Gita GPT kya hai?
   - Kya Gita GPT ka use free hai?
   - Kya Gita GPT sirf Hindi mein jawab deta hai?
   - Kya Gita GPT ke jawab Bhagavad Gita shlok par aadharit hain?
-- **Schema:** SoftwareApplication
-- **Image filename:** gita-gpt-online-tool.jpg
-- **Image alt text:** Gita GPT interface showing Bhagavad Gita wisdom answers in Hindi and English
+- **Schema:** FAQPage and WebApplication schema markup combined to highlight the interactive AI tool nature and structured Q&A.
+- **Image filename:** gita-gpt-online-krishna-wisdom.jpg
+- **Image alt text:** Gita GPT interface showing Bhagavad Gita wisdom and answers in Hindi and English
 - **Internal links to add:**
+  - [कर्मण्येवाधिकारस्ते](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-47-karmanye-vadhikaraste-hindi)
+  - [बुद्धि योग](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-49-buddhi-yog-hindi)
   - [बुद्धियों में भ्रम](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-2-verse-39-hindi)
-  - [कर्म योग](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-47-karmanye-vadhikaraste-hindi)
-  - [कर्मयोग और निर्भयता](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-40-hindi)
-- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). Improving exact match title alignment and snippet-focused terms for 'gita gpt free' will push the page past current position 27 into top 10 visibility.
-- **Caution:** Do not overload the copy with forced keywords. Maintain the devotional and practical tone of the Krishn Bhakti platform while optimizing metadata.
+- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). Low position (23.7) for 'gita gpt' and zero clicks for 'gita gpt free' indicate the page lacks explicit title-intent alignment and localized keyword reinforcement. Optimizing the title and H1 alongside contextual internal links will boost relevance and CTR.
+- **Caution:** Do not alter the core functionality or add heavy javascript that delays tool rendering. Keep text natural without keyword stuffing.
 
-### 6. [https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins)
+### 5. [https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins)
 - **Diagnosis:** SNIPPET_LOSS
 - **Estimated lost clicks:** 1.0
-- **Impressions:** 49
+- **Impressions:** 47
 - **Top query evidence:**
-  - `bhagavad gita 6.12` — position 9.7, CTR 0.00%, expected ~2.17%
+  - `bhagavad gita 6.12` — position 9.4, CTR 0.00%, expected ~2.28%
   - `bg 6.12` — position 11.4, CTR 0.00%, expected ~1.72%
 
 #### Exact Prescription
 - **Primary keyword:** bhagavad gita 6.12
-- **Secondary keywords:** bg 6.12, bhagavad gita 6.12 meaning, bhagavad gita chapter 6 verse 12, ekagram manah kritva, atma visuddhaye
-- **Recommended title:** Bhagavad Gita 6.12 Meaning: How Meditation Begins (BG 6.12)
-- **Recommended meta description:** Read Bhagavad Gita 6.12 meaning, Sanskrit shloka, and translation. Krishna explains the 4 steps of meditation: sit still, focus the mind, and purify the self.
-- **Recommended H1:** Bhagavad Gita 6.12 — Sit Down, Focus the Mind, and Purify the Self
-- **Priority:** HIGH
+- **Secondary keywords:** bg 6.12, bhagavad gita meditation steps, ekagram manah, how to meditate bhagavad gita
+- **Recommended title:** Bhagavad Gita 6.12: How to Meditate, Sit & Control the Mind
+- **Recommended meta description:** Learn Bhagavad Gita 6.12 meaning. Discover simple steps for meditation: sit steady, make the mind one-pointed, control the senses, and purify the self.
+- **Recommended H1:** Bhagavad Gita 6.12 — Sit Down, Focus the Mind and Begin Meditation
+- **Priority:** High
 - **Content changes:**
-  - Address SNIPPET_LOSS by adding a clear 'Quick Summary' or 'Verse at a Glance' box immediately after the Sanskrit shloka with word-by-word Sanskrit-to-English translation to target Google snippet extraction.
-  - Add the complete standard English translation block directly under the Devanagari verse before the commentary sections.
-  - Fix future publication date artifact ('13 जून 2026') to a valid current or past publication date to avoid indexing and snippet trust penalties.
+  - Add a direct definition box near the top answering 'What is Bhagavad Gita 6.12' to target Google Featured Snippets directly.
+  - Structure the four steps of meditation (sit, focus, restrain, purify) using clear bullet points with bold headers.
+  - Ensure the primary keyword 'bhagavad gita 6.12' appears naturally within the first 100 words.
 - **FAQ questions:**
-  - What is the main message of Bhagavad Gita 6.12?
-  - What does 'ekagram manah' mean in BG 6.12?
-  - Why does Krishna emphasize 'atma-visuddhaye' (self-purification) in meditation?
-- **Schema:** Article schema with mainEntityOfPage, headline matching recommended_h1, and an embedded FAQPage schema containing the key questions about BG 6.12.
-- **Image filename:** bhagavad-gita-6-12-meditation-mind-focus.webp
-- **Image alt text:** Bhagavad Gita 6.12 shloka showing seated meditation posture and focusing the mind
+  - {'question': 'What is the meaning of Bhagavad Gita 6.12?', 'answer': 'Bhagavad Gita 6.12 teaches that a yogi should sit in a steady posture, make the mind one-pointed (ekagram manah), control the senses and mind, and practice yoga for inner purification.'}
+  - {'question': 'How does Bhagavad Gita 6.12 explain how to start meditation?', 'answer': 'Krishna outlines four basic steps: sit on a steady seat, focus the mind entirely on one point, restrain the restless senses and mind, and practice consistently for self-purification.'}
+- **Schema:** FAQPage and BlogPosting schema
+- **Image filename:** bhagavad-gita-6-12-meditation-mind-control.jpg
+- **Image alt text:** Bhagavad Gita 6.12 verse illustration showing meditation, steady posture, and mind control
 - **Internal links to add:**
-  - [Bhagavad Gita 6.11 setting up the meditation seat](https://krishnbhakti.com/hindi-blogs/gita-shloka-6-11-dhyan-ke-liye-asan-kaise-lagayen)
-  - [Bhagavad Gita 6.14 on where to fix the mind](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-14-where-to-fix-the-mind-in-meditation-krishna-reveals-the-secret)
-  - [Bhagavad Gita 6.26 on bringing the wandering mind back](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-26-wherever-the-mind-wanders-bring-it-back-that-is-meditation)
-- **Why this treatment:** Generated by Gemini (gemini-3.8-flash). With an average rank of 9.7 and 0% CTR for core queries, aligning title tags directly with search intent and providing an extractable verse breakdown will win featured snippets and lift clicks from page 1.
-- **Caution:** Do not dilute the practical spiritual commentary with generic meditation app advice; maintain focus on authentic Gita commentators (Ramsukhdas Ji, Prabhupada, Mukundananda Ji).
+  - [Bhagavad Gita 6.14](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-14-where-to-fix-the-mind-in-meditation-krishna-reveals-the-secret)
+  - [Bhagavad Gita 6.26](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-26-wherever-the-mind-wanders-bring-it-back-that-is-meditation)
+- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). The page currently suffers from snippet loss despite ranking on page 1 (position 9.4) for its exact target queries. Adding concise snippet-targeted definitions and structured FAQ schema will help capture position zero.
+- **Caution:** Do not alter the Sanskrit shloka or the commentary excerpts from Swami Ramsukhdas, Srila Prabhupada, and Swami Mukundananda. Keep tone respectful and devotional.
 
-### 7. [https://krishnbhakti.com/hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai](https://krishnbhakti.com/hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai)
+### 6. [https://krishnbhakti.com/hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai](https://krishnbhakti.com/hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai)
 - **Diagnosis:** SNIPPET_LOSS
-- **Estimated lost clicks:** 0.8
-- **Impressions:** 18
+- **Estimated lost clicks:** 0.9
+- **Impressions:** 21
 - **Top query evidence:**
-  - `sanyog viyog meaning in hindi` — position 6.7, CTR 0.00%, expected ~4.33%
+  - `sanyog viyog meaning in hindi` — position 6.6, CTR 0.00%, expected ~4.43%
 
 #### Exact Prescription
 - **Primary keyword:** sanyog viyog meaning in hindi
-- **Secondary keywords:** None
-- **Recommended title:** गीता 6.23: संयोग-वियोग का अर्थ और सच्चा योग
-- **Recommended meta description:** संयोग और वियोग का अर्थ क्या है? गीता 6.23 कहता है — दुख के संयोग का टूटना ही योग है, जिसे दृढ़ निश्चय से साधा जाता है।
+- **Secondary keywords:** गीता 6.23, दुख से संयोग का वियोग, योग की परिभाषा भगवद गीता, अनिर्विण्णचेतसा अर्थ, Bhagavad Gita 6.23 Hindi
+- **Recommended title:** गीता 6.23: संयोग-वियोग का अर्थ और दुख से वियोग ही योग है
+- **Recommended meta description:** संयोग और वियोग का अर्थ क्या है? भगवद गीता 6.23 के अनुसार दुख के संयोग का टूटना ही असली योग है, जिसे दृढ़ निश्चय और बिना हताशा के साधा जाता है।
 - **Recommended H1:** भगवद गीता 6.23 — दुख से संयोग का टूटना ही असली योग है — और इसे दृढ़ निश्चय से साधो
-- **Priority:** HIGH
+- **Priority:** Medium
 - **Content changes:**
-  - Add unique depth beyond the direct answer: modern-life application, examples, comparison, or FAQ.
+  - Add a direct definition paragraph addressing 'sanyog viyog meaning in hindi' naturally near the top introduction to capture the exact search query intent.
+  - Ensure headings clearly map out the commentary from Swami Ramsukhdas, Srila Prabhupada, and Swami Mukundananda for structured reading.
 - **FAQ questions:**
-  - None
-- **Schema:** Article + BreadcrumbList where appropriate
+  - {'question': 'दुख से वियोग का क्या अर्थ है?', 'answer': 'दुख से वियोग का अर्थ है कि जीवन में दुखद परिस्थितियाँ आने पर भी उनसे अपना आंतरिक जुड़ाव या तादात्म्य तोड़ लेना। परिस्थिति बाहर रहती है, लेकिन मन उससे विचलित नहीं होता।'}
+  - {'question': 'अनिर्विण्णचेतसा का क्या मतलब है?', 'answer': 'अनिर्विण्णचेतसा का अर्थ है बिना हताश हुए या बिना थके हुए। साधना के मार्ग में आने वाली निराशा या थकान के बावजूद निरंतर प्रयास करते रहना ही अनिर्विण्णचेतसा है।'}
+- **Schema:** Article, FAQPage
+- **Image filename:** gita-shloka-6-23-dukh-se-viyog-hi-yog-hai.jpg
+- **Image alt text:** भगवद गीता 6.23 श्लोक - दुख से संयोग का वियोग और योग की परिभाषा
 - **Internal links to add:**
-  - [भगवद गीता 6.2 — असली योग तब शुरू होता है जब मन की पकड़ ढीली होने लगे |](https://krishnbhakti.com/hindi-blogs/gita-shloka-6-2-sanyas-aur-yoga-ek-hi-hai)
-  - [भगवद गीता 6.17 — खाना, सोना, काम, मनोरंजन — सब में संतुलन ही दुख का अं](https://krishnbhakti.com/hindi-blogs/gita-shloka-6-17-niyamit-jeevan-se-mitega-dukh)
-  - [भगवद गीता 6.4 — कैसे पहचानें कि आप सच में योग में आ गए हैं? | Krishna ](https://krishnbhakti.com/hindi-blogs/gita-shloka-6-4-yogarudha-ki-pehchan)
-- **Why this treatment:** Deterministic fallback used because AI generation was unavailable. Last error: gemini-3.8-flash: ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60).
-- **Caution:** Review before publishing; this fallback does not claim search-volume data.
+  - [असली योग की शुरुआत](https://krishnbhakti.com/hindi-blogs/gita-shloka-6-2-sanyas-aur-yoga-ek-hi-hai)
+  - [दुख का अंत](https://krishnbhakti.com/hindi-blogs/gita-shloka-6-17-niyamit-jeevan-se-mitega-dukh)
+- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). The page currently ranks at position 6.6 for 'sanyog viyog meaning in hindi' with zero clicks due to snippet loss. Optimizing the title, meta description, and incorporating the precise keyword naturally will improve CTR and secure featured snippets.
+- **Caution:** Do not alter the spiritual tone or poetic flow of the article. Avoid keyword stuffing for 'sanyog viyog meaning in hindi' and maintain natural Hindi syntax.
 
-### 8. [https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering)
+### 7. [https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering)
 - **Diagnosis:** SNIPPET_LOSS, RANK_LOW_AND_WEAK
 - **Estimated lost clicks:** 0.7
 - **Impressions:** 52
@@ -397,36 +369,60 @@
 
 #### Exact Prescription
 - **Primary keyword:** Yuktahara Viharasya
-- **Secondary keywords:** Bhagavad Gita 6.17 meaning, Gita 6.17 balance in eating rest work sleep, yogo bhavati dukha ha
-- **Recommended title:** Bhagavad Gita 6.17: Yuktahara Viharasya for Balanced Living
-- **Recommended meta description:** Discover Bhagavad Gita 6.17 meaning. Learn how Krishna's formula of yuktahara viharasya—balanced eating, rest, work, and sleep—ends all suffering.
-- **Recommended H1:** Bhagavad Gita 6.17: Yuktahara Viharasya and Balance in Life
-- **Priority:** High
+- **Secondary keywords:** Bhagavad Gita 6.17 meaning, yogo bhavati dukha ha, balance in eating rest work and sleep, Bhagavad Gita on lifestyle balance
+- **Recommended title:** Yuktahara Viharasya: Bhagavad Gita 6.17 Meaning on Balance
+- **Recommended meta description:** Discover Bhagavad Gita 6.17 meaning. Krishna explains how yuktahara viharasya — balanced eating, rest, work, and sleep — ends all suffering.
+- **Recommended H1:** Bhagavad Gita 6.17: Yuktahara Viharasya — Balance Ends All Suffering
+- **Priority:** Medium
 - **Content changes:**
-  - Add a clear, concise definition of Yuktahara Viharasya right at the beginning of the article to capture Google featured snippets.
-  - Structure the four pillars (eating, recreation, work, sleep) using clear H2 or H3 subheadings with bullet points for enhanced readability.
-  - Include direct contextual links to the related Hindi and English lifestyle balance posts to improve topical clustering.
+  - Refine the H1 to feature the core exact-match Sanskrit term 'Yuktahara Viharasya' to align with current search query intent.
+  - Add a clear introductory definition block defining ahara, vihara, cheshta, and svapna-avabodha immediately below the H1 for quick snippet targeting.
+  - Optimize internal anchor text pointing to related Hindi lifestyle balance blogs to strengthen topical relevance across language directories.
 - **FAQ questions:**
-  - {'question': 'What is the meaning of Yuktahara Viharasya in Bhagavad Gita 6.17?', 'answer': 'Yuktahara viharasya refers to the practice of maintaining balance and regulation in eating, recreation, work effort, and sleeping habits, neither too much nor too little.'}
-  - {'question': 'How does Bhagavad Gita 6.17 end suffering?', 'answer': 'According to Krishna in Gita 6.17, when a practitioner balances their daily physical habits and duties, yoga naturally becomes the destroyer of all physical and mental suffering (duhkha-ha).'}
-- **Schema:** FAQPage and Article Schema
+  - {'question': 'What is the meaning of Yuktahara Viharasya in Bhagavad Gita 6.17?', 'answer': 'Yuktahara viharasya refers to a regulated lifestyle involving balanced eating and recreation, regulated effort in work, and balanced sleep and waking.'}
+  - {'question': 'How does Bhagavad Gita 6.17 help end suffering?', 'answer': 'Krishna explains that when physical habits like diet, sleep, and work are balanced rather than extreme, yoga destroys physical and mental suffering.'}
+- **Schema:** FAQPage Schema + Article Schema
 - **Image filename:** bhagavad-gita-6-17-yuktahara-viharasya-balance.jpg
-- **Image alt text:** Bhagavad Gita 6 17 Yuktahara Viharasya balance in eating rest work and sleep
+- **Image alt text:** Bhagavad Gita 6.17 illustration showing balanced eating, rest, work and sleep for Yuktahara Viharasya
 - **Internal links to add:**
-  - [थकान और संतुलन की कला (Hindi Guide on Gita 6.17)](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-6-verse-17-balance-life)
-  - [गीता 6.23: दुःख से वियोग ही योग है](https://krishnbhakti.com/hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai)
-- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). Low CTR and low ranking positions for exact-match queries like 'yuktahara viharasya' indicate that snippet optimization, tighter title matching, and structured definitions will capture the top position.
-- **Caution:** Do not alter the spiritual and commentary-based authenticity of the text by Swami Ramsukhdas, Prabhupada, and Swami Mukundananda. Keep focus strictly on Bhagavad Gita 6.17.
+  - [संतुलन की कला](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-6-verse-17-balance-life)
+- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). Targeting exact-match search queries like 'yuktahara viharasya' with optimized on-page headings and structured snippets will help improve rankings from position 10 and recover lost featured snippets.
+- **Caution:** Do not dilute the Sanskrit shloka analysis with excessive modern wellness jargon; maintain focus on traditional commentaries by Swami Ramsukhdas, Prabhupada, and Swami Mukundananda.
 
-### 9. [https://krishnbhakti.com/english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop)
+### 8. [https://krishnbhakti.com/english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop)
 - **Diagnosis:** SNIPPET_LOSS
 - **Estimated lost clicks:** 0.5
 - **Impressions:** 17
 - **Top query evidence:**
   - `bhagavad gita 6.38` — position 7.8, CTR 0.00%, expected ~3.18%
-- **Prescription:** Google likely answers this directly in the SERP (featured snippet / People Also Ask), so users don't need to click. Add something the snippet can't show: a 'today's context' section, a short video, or a comparison table. Don't just rewrite the title.
 
-### 10. [https://krishnbhakti.com/english-blogs/bhagavad-gita-2-27-english](https://krishnbhakti.com/english-blogs/bhagavad-gita-2-27-english)
+#### Exact Prescription
+- **Primary keyword:** bhagavad gita 6.38
+- **Secondary keywords:** bhagavad gita 6.38 meaning, dealing with spiritual failure, mind wandering during meditation gita, fear of spiritual failure
+- **Recommended title:** Bhagavad Gita 6.38: Dealing with Spiritual Failure & Wandering Mind
+- **Recommended meta description:** Does your mind wander during meditation? Explore Bhagavad Gita 6.38 to understand why spiritual setbacks are not failures but steps on the journey.
+- **Recommended H1:** Bhagavad Gita 6.38: Dealing with Spiritual Failure and a Wandering Mind
+- **Priority:** High
+- **Content changes:**
+  - Place the exact verse translation of Bhagavad Gita 6.38 and its direct English meaning closer to the top of the article to satisfy search intent faster and recover featured snippets.
+  - Add structured subheadings addressing how to manage a wandering mind during meditation and the concept of spiritual capital.
+  - Ensure clear definitions of Sanskrit terms like ubhaya-vibhrashtah and chhinna-abhram to improve topical depth.
+- **FAQ questions:**
+  - {'question': 'What is the meaning of Bhagavad Gita 6.38?', 'answer': "Bhagavad Gita 6.38 addresses Arjuna's fear that someone who strives for spiritual realization but fails or strays from the path will perish like a scattered cloud, losing both material and spiritual success."}
+  - {'question': 'What does Krishna say about spiritual failure in the Bhagavad Gita?', 'answer': "Krishna teaches that any sincere spiritual effort is never lost. Even if the mind wanders or progress pauses, accumulated spiritual capital remains preserved for the soul's future advancement."}
+  - {'question': 'How do I deal with a wandering mind during meditation according to the Gita?', 'answer': 'The Gita advises patience and consistent redirection. Acknowledging setbacks without guilt and maintaining the intention to return to the practice is considered true progress.'}
+- **Schema:** Article and FAQPage schema markup to help secure Google rich results and snippet placement for query variations.
+- **Image filename:** bhagavad-gita-6-38-dealing-with-spiritual-failure.jpg
+- **Image alt text:** Bhagavad Gita 6.38 illustration showing Krishna and Arjuna discussing spiritual failure and meditation
+- **Internal links to add:**
+  - [भगवद गीता 6.37](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-37-arjun-ka-dar)
+  - [Bhagavad Gita 6.39](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-39-english)
+  - [Bhagavad Gita 6.40: Fear of Failure and Krishna's Assurance](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-40-english)
+  - [Bhagavad Gita 6.41](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-41-when-spiritual-path-feels-difficult)
+- **Why this treatment:** Generated by Gemini (gemini-3.5-flash-lite). The page ranks on page 1 (position 7.8) for 'bhagavad gita 6.38' but lacks featured snippet visibility. Improving direct answer clarity and adding FAQ schema will capture click-through traffic.
+- **Caution:** Do not remove commentary from Swami Ramsukhdas Ji and A.C. Bhaktivedanta Swami Prabhupada, as they provide authentic commentary value.
+
+### 9. [https://krishnbhakti.com/english-blogs/bhagavad-gita-2-27-english](https://krishnbhakti.com/english-blogs/bhagavad-gita-2-27-english)
 - **Diagnosis:** RANK_LOW_AND_WEAK
 - **Estimated lost clicks:** 0.3
 - **Impressions:** 18
@@ -434,28 +430,36 @@
   - `bhagavad gita 2.27` — position 13.3, CTR 0.00%, expected ~1.43%
 - **Prescription:** Low position AND below-expected CTR when shown. Lowest priority to fix directly - likely needs the page rebuilt/expanded, not a quick edit.
 
-### 11. [https://krishnbhakti.com/english-blogs/gita-chapter-2-verse-4-english](https://krishnbhakti.com/english-blogs/gita-chapter-2-verse-4-english)
+### 10. [https://krishnbhakti.com/english-blogs/bhagavad-gita-5-27-when-mind-wont-stop-gita-says-do-this](https://krishnbhakti.com/english-blogs/bhagavad-gita-5-27-when-mind-wont-stop-gita-says-do-this)
 - **Diagnosis:** RANK_LOW_AND_WEAK
-- **Estimated lost clicks:** 0.2
-- **Impressions:** 15
+- **Estimated lost clicks:** 0.3
+- **Impressions:** 23
 - **Top query evidence:**
-  - `bhagavad gita 2.4` — position 13.9, CTR 0.00%, expected ~1.35%
+  - `bhagavad gita 5.27` — position 13.0, CTR 0.00%, expected ~1.46%
 - **Prescription:** Low position AND below-expected CTR when shown. Lowest priority to fix directly - likely needs the page rebuilt/expanded, not a quick edit.
 
-### 12. [https://krishnbhakti.com/english-blogs/bhagavad-gita-6-14-where-to-fix-the-mind-in-meditation-krishna-reveals-the-secret](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-14-where-to-fix-the-mind-in-meditation-krishna-reveals-the-secret)
+### 11. [https://krishnbhakti.com/english-blogs/bhagavad-gita-2-41-the-secret-of-focused-mind](https://krishnbhakti.com/english-blogs/bhagavad-gita-2-41-the-secret-of-focused-mind)
+- **Diagnosis:** RANK_LOW_AND_WEAK
+- **Estimated lost clicks:** 0.3
+- **Impressions:** 18
+- **Top query evidence:**
+  - `vyavasayatmika buddhi` — position 12.2, CTR 0.00%, expected ~1.57%
+- **Prescription:** Low position AND below-expected CTR when shown. Lowest priority to fix directly - likely needs the page rebuilt/expanded, not a quick edit.
+
+### 12. [https://krishnbhakti.com/english-blogs/gita-chapter-2-verse-4-english](https://krishnbhakti.com/english-blogs/gita-chapter-2-verse-4-english)
 - **Diagnosis:** RANK_LOW_AND_WEAK
 - **Estimated lost clicks:** 0.2
 - **Impressions:** 16
 - **Top query evidence:**
-  - `bhagavad gita 6.14` — position 13.9, CTR 0.00%, expected ~1.35%
+  - `bhagavad gita 2.4` — position 13.7, CTR 0.00%, expected ~1.38%
 - **Prescription:** Low position AND below-expected CTR when shown. Lowest priority to fix directly - likely needs the page rebuilt/expanded, not a quick edit.
 
 ### 13. [https://krishnbhakti.com/english-blogs/bhagavad-gita-6-5-uplift-yourself-before-your-mind-destroys-you](https://krishnbhakti.com/english-blogs/bhagavad-gita-6-5-uplift-yourself-before-your-mind-destroys-you)
 - **Diagnosis:** RANK_LOW_AND_WEAK
 - **Estimated lost clicks:** 0.2
-- **Impressions:** 16
+- **Impressions:** 18
 - **Top query evidence:**
-  - `bhagavad gita 6.5` — position 14.2, CTR 0.00%, expected ~1.30%
+  - `bhagavad gita 6.5` — position 14.6, CTR 0.00%, expected ~1.26%
 - **Prescription:** Low position AND below-expected CTR when shown. Lowest priority to fix directly - likely needs the page rebuilt/expanded, not a quick edit.
 
 ### 14. [https://krishnbhakti.com/](https://krishnbhakti.com/)
@@ -467,18 +471,10 @@
   - `bhakti website` — position 37.0, CTR 0.00%, expected ~0.33%
 - **Prescription:** Low position AND below-expected CTR when shown. Lowest priority to fix directly - likely needs the page rebuilt/expanded, not a quick edit.
 
-### 15. [https://krishnbhakti.com/english-blogs/bhagavad-gita-5-27-when-mind-wont-stop-gita-says-do-this](https://krishnbhakti.com/english-blogs/bhagavad-gita-5-27-when-mind-wont-stop-gita-says-do-this)
-- **Diagnosis:** RANK_LOW
-- **Estimated lost clicks:** 0.0
-- **Impressions:** 27
-- **Top query evidence:**
-  - `bhagavad gita 5.27` — position 13.3, CTR 3.70%, expected ~1.42%
-- **Prescription:** When this page IS shown, people click at a healthy rate - the content and title work. The problem is it isn't ranking high enough. This is an authority/depth issue: expand the content (more sections, FAQs, internal links pointing to it) rather than touching the title.
-
 ## 🔎 Content Gaps — New Article Opportunities
 | Query | Impressions | Best position | Recommended action |
 |---|---:|---:|---|
-| gita gpt | 35 | 28 | Create/strengthen a dedicated page targeting this intent |
+| gita gpt | 32 | 24 | Create/strengthen a dedicated page targeting this intent |
 | 6.17 | 27 | 26 | Create/strengthen a dedicated page targeting this intent |
 | bhagavad gita on twin souls | 23 | 56 | Create/strengthen a dedicated page targeting this intent |
 | bhakti website | 20 | 37 | Create/strengthen a dedicated page targeting this intent |
@@ -504,6 +500,7 @@
 | [भगवद गीता 6.42: क्या ध्यान और भक्ति में असफलता का ](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-42-hindi) | [भगवद गीता 6.43: आध्यात्मिक असफलता का डर और उसका सम](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-43-hindi) | 0.931 |
 | [भगवद गीता 2.49: बुद्धि योग और निष्काम कर्म का रहस्](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-49-buddhi-yog-hindi) | [कर्मफल के बंधन से मुक्ति का रहस्य — भगवद गीता 2.51](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-51-hindi-blog) | 0.928 |
 | [कर्मफल के बंधन से मुक्ति का रहस्य — भगवद गीता 2.51](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-51-hindi-blog) | [भगवद गीता 2.49: बुद्धि योग और निष्काम कर्म का रहस्](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-49-buddhi-yog-hindi) | 0.928 |
+| [Bhagavad Gita 2.62 English Blog: From Contemplatio](https://krishnbhakti.com/english-blogs/bhagavad-gita-2-62-english-blog) | [Gita 2.62 Breakdown — From Thought to Destruction](https://krishnbhakti.com/english-blogs/bhagavad-gita-chapter-2-verse-62-english-explanation) | 0.928 |
 | [Bhagavad Gita 2.25 in Hindi — आत्मा की अमरता और जी](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-25-hindi-soul-immortality-peace) | [Bhagavad Gita 2.29 in Hindi: The Wonder of the Sou](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-29-atma-ka-rahasya-hindi) | 0.927 |
 | [Bhagavad Gita 2.29 in Hindi: The Wonder of the Sou](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-29-atma-ka-rahasya-hindi) | [Bhagavad Gita 2.25 in Hindi — आत्मा की अमरता और जी](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-25-hindi-soul-immortality-peace) | 0.927 |
 | [जब ज़िंदगी में सब बिखर जाए, तो गीता का यह श्लोक या](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-20-aatma-ki-amarata-hindi) | [अमर है आत्मा, शस्त्र भी नहीं काट सकते — गीता 2.24](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-24-hindi-blog) | 0.926 |
@@ -515,7 +512,6 @@
 | [भगवद गीता 6.40: असफलता का डर और कृष्ण का आश्वासन](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-40-hindi) | [भगवद गीता 6.37: क्या आध्यात्मिक पथ से भटकने वाले क](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-6-37-arjun-ka-dar) | 0.923 |
 | [जब युद्ध में डर लगे: भगवद गीता 2.35 की गहरी सीख](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-2-verse-35-hindi) | [जब अपयश और बदनामी का डर सताए, भगवद गीता 2.36 का सं](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-36-fear-of-disgrace-hindi) | 0.923 |
 | [जिसे कोई काट नहीं सकता, आग जला नहीं सकती — गीता 2.](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-17-atma-amarta-hindi) | [Bhagavad Gita 2.25 in Hindi — आत्मा की अमरता और जी](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-25-hindi-soul-immortality-peace) | 0.921 |
-| [Bhagavad Gita 2.25 in Hindi — आत्मा की अमरता और जी](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-25-hindi-soul-immortality-peace) | [जिसे कोई काट नहीं सकता, आग जला नहीं सकती — गीता 2.](https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-17-atma-amarta-hindi) | 0.921 |
 
 ## Next Follow-up
 - Re-run Search Console/GA4 after meaningful changes.
