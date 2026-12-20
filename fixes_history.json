@@ -2481,7 +2481,9 @@
     "pr": 16,
     "url": "https://github.com/kshvchvr-gif/krishnbhakti-web/pull/16",
     "branch": "seo-autofix",
-    "status": "open",
+    "status": "merged",
+    "merged_at": "2026-12-20T16:58:33Z",
+    "merge_commit_sha": "bb49e5896c553c64973d47b3596e47ac3526d8ea",
     "pages": [
       "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-38-when-your-mind-wont-stop"
     ],
@@ -2499,23 +2501,14 @@
             "new": "Bhagavad Gita 6.38: Dealing with Spiritual Failure & Wandering Mind"
           },
           {
-            "type": "OG_TITLE",
-            "old": "Bhagavad Gita 6.38: Dealing with Spiritual Failure",
-            "new": "Bhagavad Gita 6.38: Dealing with Spiritual Failure & Wandering Mind"
-          },
-          {
             "type": "META_DESCRIPTION",
-            "old": "Does your mind wander during meditation? Krishna explains why it's not a failure, but a part of the journey in Bhagavad Gita 6.38.",
-            "new": "Does your mind wander during meditation? Explore Bhagavad Gita 6.38 to understand why spiritual setbacks are not failures but steps on the journey."
-          },
-          {
-            "type": "OG_DESCRIPTION",
             "old": "Does your mind wander during meditation? Krishna explains why it's not a failure, but a part of the journey in Bhagavad Gita 6.38.",
             "new": "Does your mind wander during meditation? Explore Bhagavad Gita 6.38 to understand why spiritual setbacks are not failures but steps on the journey."
           }
         ]
       }
     ],
-    "direction": "pending"
+    "direction": "pending",
+    "notes": "Batch 5 = only safe unlocked recommendation from 20 Dec report. Auto-fix draft PR #16 marked ready then merged via --merge. Metadata-only 4 lines. H1/FAQ/image content suggestions skipped to keep view/design unchanged."
   }
 ]
