@@ -55,7 +55,6 @@ jobs:
           for u in urls:
             try:
               r = gsc.urlInspection().index().inspect(
-                  siteUrl=site,
                   body={"inspectionUrl": u, "siteUrl": site}
               ).execute().get("inspectionResult", {})
               idx = r.get("indexStatusResult", {})
