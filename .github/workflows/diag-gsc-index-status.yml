@@ -8,6 +8,10 @@ on:
         description: "Comma-separated URLs (blank = representative sample)"
         required: false
         default: ""
+      all_sitemap:
+        description: "Set true to inspect every URL in live sitemap.xml"
+        required: false
+        default: "false"
 
 permissions:
   contents: read
@@ -27,9 +31,10 @@ jobs:
           GSC_SA_KEY: ${{ secrets.GSC_SA_KEY }}
           GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
           URLS: ${{ github.event.inputs.urls }}
+          ALL_SITEMAP: ${{ github.event.inputs.all_sitemap }}
         run: |
           python - <<'PY'
-          import os, json
+          import os, json, re, urllib.request, collections
           from google.oauth2 import service_account
           from googleapiclient.discovery import build
 
@@ -50,19 +55,38 @@ jobs:
           ]
           raw = (os.environ.get("URLS") or "").strip()
           urls = [u.strip() for u in raw.split(",") if u.strip()] or sample
+          if (os.environ.get("ALL_SITEMAP") or "").strip().lower() == "true":
+            xml = urllib.request.urlopen(
+                urllib.request.Request("https://krishnbhakti.com/sitemap.xml",
+                                       headers={"User-Agent": "seo-doctor-agent"}),
+                timeout=60).read().decode("utf-8", "replace")
+            urls = [u.strip() for u in re.findall(r"<loc>\s*([^<]+)\s*</loc>", xml)]
+            print("### SITEMAP URLS:", len(urls))
 
-          print("### GSC URL INSPECTION —", site)
+          print("### GSC URL INSPECTION —", site, "| count:", len(urls))
+          tally = collections.Counter()
+          problems = []
           for u in urls:
             try:
               r = gsc.urlInspection().index().inspect(
                   body={"inspectionUrl": u, "siteUrl": site}
               ).execute().get("inspectionResult", {})
               idx = r.get("indexStatusResult", {})
-              print("\nURL:", u)
-              print("  verdict:", idx.get("verdict"), "| coverageState:", idx.get("coverageState"))
-              print("  robots:", idx.get("robotsTxtState"), "| indexable:", idx.get("indexingState"))
-              print("  lastCrawl:", idx.get("lastCrawlTime"), "| pageFetch:", idx.get("pageFetchState"))
-              print("  googleCanonical:", idx.get("googleCanonical"), "| userCanonical:", idx.get("userCanonical"))
+              v = idx.get("verdict")
+              c = idx.get("coverageState")
+              tally[(v, c)] += 1
+              print("URL:", u, "|", v, "|", c, "| robots:", idx.get("robotsTxtState"),
+                    "| indexable:", idx.get("indexingState"), "| fetch:", idx.get("pageFetchState"))
+              if v != "PASS" or "indexed" not in (c or "").lower():
+                problems.append((u, v, c, idx.get("googleCanonical"), idx.get("userCanonical")))
             except Exception as e:
-              print("\nURL:", u, "\n  ERROR:", str(e)[:300])
+              tally[("ERROR", str(e)[:120])] += 1
+              problems.append((u, "ERROR", str(e)[:120], "", ""))
+
+          print("\n### SUMMARY")
+          for (v, c), n in tally.most_common():
+            print(" ", n, "|", v, "|", c)
+          print("### PROBLEM URLS:", len(problems))
+          for p in problems[:80]:
+            print("  ", p)
           PY
