@@ -1,0 +1,63 @@
+name: GSC Index Priority Diagnostic
+
+# Read-only: rank the non-indexed URLs from the 21 Dec audit by GSC demand.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install deps
+        run: pip install google-api-python-client==2.149.0 google-auth==2.35.0
+      - name: Rank non-indexed URLs by GSC impressions
+        env:
+          GSC_SA_KEY: ${{ secrets.GSC_SA_KEY }}
+          GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
+        run: |
+          python - <<'PY'
+          import os, json, datetime, re
+          from google.oauth2 import service_account
+          from googleapiclient.discovery import build
+
+          audit = open("reports/index-audit-2026-12-21.md", encoding="utf-8").read()
+          state, cur = {}, ""
+          for line in audit.splitlines():
+              if line.startswith("## "):
+                  cur = line[3:].strip()
+              elif line.startswith("- https://"):
+                  state[line[2:].strip()] = cur
+
+          key = json.loads(os.environ["GSC_SA_KEY"])
+          gsc = build("searchconsole", "v1", credentials=service_account.Credentials.from_service_account_info(
+              key, scopes=["https://www.googleapis.com/auth/webmasters.readonly"]))
+          site = os.environ.get("GSC_SITE_URL") or "sc-domain:krishnbhakti.com"
+          end = datetime.date.today() - datetime.timedelta(days=2)
+          start = end - datetime.timedelta(days=89)
+          body = {"startDate": start.isoformat(), "endDate": end.isoformat(),
+                  "dimensions": ["page"], "rowLimit": 5000}
+          rows = gsc.searchanalytics().query(siteUrl=site, body=body).execute().get("rows", [])
+          by_page = {}
+          for r in rows:
+              u = r["keys"][0].rstrip("/")
+              by_page[u] = (r.get("clicks", 0), r.get("impressions", 0),
+                            round(r.get("ctr", 0), 4), round(r.get("position", 0), 1))
+
+          print("### WINDOW", start, "..", end, "| GSC pages:", len(by_page), "| audit non-indexed:", len(state))
+          hits = []
+          for u, st in state.items():
+              m = by_page.get(u.rstrip("/"), (0, 0, 0, 0))
+              hits.append((m[1], m[0], m[3], m[2], u, st))
+          hits.sort(reverse=True)
+          print("### NON-INDEXED WITH IMPRESSIONS:", sum(1 for h in hits if h[0] > 0))
+          print("### TOP 30")
+          for impr, clicks, pos, ctr, u, st in hits[:30]:
+              print(f"  impr={impr:5d} clicks={clicks:3d} pos={pos:5.1f} ctr={ctr:.4f} | {st[:22]:22s} | {u}")
+          PY
