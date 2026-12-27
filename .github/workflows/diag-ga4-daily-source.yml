@@ -1,7 +1,12 @@
 name: GA4 Daily Source Diagnostic
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Lookback window in days"
+        required: false
+        default: "21"
 
 permissions:
   contents: read
@@ -20,9 +25,10 @@ jobs:
         env:
           GSC_SA_KEY: ${{ secrets.GSC_SA_KEY }}
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          DAYS: ${{ github.event.inputs.days }}
         run: |
           python - <<'PY'
-          import os, json
+          import os, json, datetime
           from google.oauth2 import service_account
           from google.analytics.data_v1beta import BetaAnalyticsDataClient
           from google.analytics.data_v1beta.types import (
@@ -33,29 +39,19 @@ jobs:
               key, scopes=["https://www.googleapis.com/auth/analytics.readonly"]))
           P = f"properties/{os.environ['GA4_PROPERTY_ID']}"
 
-          print("=== DAILY x SOURCE/MEDIUM Oct 25 - Nov 10 ===")
+          days = int(os.environ.get("DAYS") or 21)
+          end = datetime.date.today()
+          start = end - datetime.timedelta(days=days - 1)
+          print("=== DAILY x SOURCE/MEDIUM", start, "..", end, "===")
           req = RunReportRequest(
               property=P,
               dimensions=[Dimension(name="date"), Dimension(name="sessionSource"), Dimension(name="sessionMedium")],
               metrics=[Metric(name="sessions"), Metric(name="screenPageViews")],
-              date_ranges=[DateRange(start_date="2026-10-25", end_date="2026-11-10")],
+              date_ranges=[DateRange(start_date=start.isoformat(), end_date=end.isoformat())],
               order_bys=[OrderBy(dimension=OrderBy.DimensionOrderBy(dimension_name="date"))],
-              limit=500,
+              limit=1000,
           )
           for row in ga.run_report(req).rows:
               print(row.dimension_values[0].value, f"{row.dimension_values[1].value}/{row.dimension_values[2].value}",
-                    row.metric_values[0].value, row.metric_values[1].value)
-
-          print("=== DAILY x PAGE PATH (top pages) Nov 1 - Nov 10 ===")
-          req2 = RunReportRequest(
-              property=P,
-              dimensions=[Dimension(name="date"), Dimension(name="pagePath")],
-              metrics=[Metric(name="screenPageViews"), Metric(name="sessions")],
-              date_ranges=[DateRange(start_date="2026-11-01", end_date="2026-11-10")],
-              order_bys=[OrderBy(dimension=OrderBy.DimensionOrderBy(dimension_name="date"))],
-              limit=500,
-          )
-          for row in ga.run_report(req2).rows:
-              print(row.dimension_values[0].value, row.dimension_values[1].value[:70],
                     row.metric_values[0].value, row.metric_values[1].value)
           PY
