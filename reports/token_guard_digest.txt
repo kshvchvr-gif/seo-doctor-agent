@@ -1,13 +1,14 @@
-🔄 Token Guard — 1 token(s) refreshed
+🚨 Token Guard — 1 need action, 0 refreshed
 
 TOKEN GUARD — weekly OAuth check
-Checked: 2026-12-21T11:18:18Z
-Refreshed: 1 · Need action: 0 · Healthy: 2 · Not configured: 4
+Checked: 2026-12-28T12:36:49Z
+Refreshed: 0 · Need action: 1 · Healthy: 2 · Not configured: 4
 
 ✅ Facebook + Instagram   ok              —
     token does not expire
-🔄 YouTube / Google       refreshed       0.04d left
-    token already expired; rotated: YOUTUBE_ACCESS_TOKEN updated
+🚨 YouTube / Google       action_needed   -7.0d left
+    token already expired; refresh failed: 401 Client Error: Unauthorized for url: https://api.github.com/repos/kshvchvr-gif/seo-doctor-agent/actions/secrets/public-key
+    Re-authorise: https://accounts.google.com/o/oauth2/v2/auth?client_id=416420896309-v3lrpalhf1i8mn22r6ukslp731554end.apps.googleusercontent.com&response_type=code&redirect_uri=http%3A%2F%2Flocalhost%3A8080%2Fcallback&state=token-guard-youtube&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.readonly+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fyoutube.upload&access_type=offline&prompt=consent
 ✅ Facebook Page token    ok              —
     Page token is valid (no auto-refresh endpoint)
 ⚪ Pinterest              not_configured  —
