@@ -1,9 +1,9 @@
-# 🏥 Website Health Report — 2026-12-29
+# 🏥 Website Health Report — 2026-12-30
 
 ## Status
 - Overall: **🟢 OK**
 - Pages checked: **80**
-- SSL certificate: **34 days** left
+- SSL certificate: **33 days** left
 
 ## Availability (critical URLs)
 | URL | Status |
@@ -19,7 +19,7 @@
 ## robots.txt & sitemap.xml
 - robots.txt: **200**
 - sitemap declared in robots.txt: **True**
-- sitemap.xml: **200**, URLs listed: **389**
+- sitemap.xml: **200**, URLs listed: **391**
 
 ## Broken internal links
 - None found ✅
