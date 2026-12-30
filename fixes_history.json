@@ -2473,8 +2473,22 @@
         ]
       }
     ],
-    "direction": "pending",
-    "notes": "Batch 4 metadata-only. 2.48 used 'Equanimity' instead of report's 'Secrets' (body never says secrets). 6.6 kept existing Atmana Sargo Jitah phrase already present on page. Skipped content-rebuild/protected pages."
+    "direction": "flat",
+    "notes": "Batch 4 metadata-only. 2.48 used 'Equanimity' instead of report's 'Secrets' (body never says secrets). 6.6 kept existing Atmana Sargo Jitah phrase already present on page. Skipped content-rebuild/protected pages.",
+    "verification": {
+      "direction": "flat",
+      "before": {
+        "clicks": 5.0,
+        "impressions": 496.0
+      },
+      "before_days": 28,
+      "after": {
+        "clicks": 2.0,
+        "impressions": 167.0
+      },
+      "after_days": 13,
+      "checked_on": "2026-12-30"
+    }
   },
   {
     "date": "2026-12-20",
