@@ -2524,5 +2524,47 @@
     ],
     "direction": "pending",
     "notes": "Batch 5 = only safe unlocked recommendation from 20 Dec report. Auto-fix draft PR #16 marked ready then merged via --merge. Metadata-only 4 lines. H1/FAQ/image content suggestions skipped to keep view/design unchanged."
+  },
+  {
+    "date": "2027-01-01",
+    "pr": 18,
+    "url": "https://github.com/kshvchvr-gif/krishnbhakti-web/pull/18",
+    "branch": "seo-autofix",
+    "status": "open",
+    "pages": [
+      "https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-25-hindi-soul-immortality-peace"
+    ],
+    "files": [
+      "hindi-blogs/bhagavad-gita-2-25-hindi-soul-immortality-peace.html"
+    ],
+    "fixes": [
+      {
+        "file": "hindi-blogs/bhagavad-gita-2-25-hindi-soul-immortality-peace.html",
+        "url": "https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-25-hindi-soul-immortality-peace",
+        "changes": [
+          {
+            "type": "TITLE",
+            "old": "Bhagavad Gita 2.25 in Hindi — आत्मा की अमरता और जीवन का सत्य",
+            "new": "Bhagavad Gita 2.25 in Hindi: आत्मा की अमरता और जीवन का सत्य"
+          },
+          {
+            "type": "OG_TITLE",
+            "old": "Bhagavad Gita 2.25 in Hindi — आत्मा की अमरता और जीवन का सत्य",
+            "new": "Bhagavad Gita 2.25 in Hindi: आत्मा की अमरता और जीवन का सत्य"
+          },
+          {
+            "type": "META_DESCRIPTION",
+            "old": "गीता के दूसरे अध्याय के 25वें श्लोक में जानिए आत्मा के अव्यक्त और अमर स्वरूप का रहस्य। जीवन के हर डर से मुक्ति पाएं।",
+            "new": "गीता के दूसरे अध्याय के 25वें श्लोक में जानिए आत्मा के अव्यक्त और अमर स्वरूप का रहस्य। जीवन के हर डर से मुक्ति पाएं। पढ़ें पूर्ण हिंदी अर्थ और व्याख्या।"
+          },
+          {
+            "type": "OG_DESCRIPTION",
+            "old": "गीता के दूसरे अध्याय के 25वें श्लोक में जानिए आत्मा के अव्यक्त और अमर स्वरूप का रहस्य। जीवन के हर डर से मुक्ति पाएं।",
+            "new": "गीता के दूसरे अध्याय के 25वें श्लोक में जानिए आत्मा के अव्यक्त और अमर स्वरूप का रहस्य। जीवन के हर डर से मुक्ति पाएं। पढ़ें पूर्ण हिंदी अर्थ और व्याख्या।"
+          }
+        ]
+      }
+    ],
+    "direction": "pending"
   }
 ]
