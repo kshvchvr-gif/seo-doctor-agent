@@ -1,62 +1,64 @@
 {
   "fixes": [
     {
-      "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en",
-      "file": "english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en.html",
-      "image_alt": "Bhagavad Gita 2.48 Yogastha Kuru Karmani meaning and practice of equanimity",
-      "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
-    },
-    {
-      "url": "https://krishnbhakti.com/hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai",
-      "file": "hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai.html",
-      "title": "संयोग और वियोग का अर्थ क्या है? गीता 6.23 | Krishna Bhakti",
-      "meta_description": "संयोग और वियोग का अर्थ क्या है? भगवद गीता 6.23 के अनुसार दुख के संयोग का टूटना ही असली योग है। स्वामी रामसुखदास और प्रभुपाद जी की व्याख्या पढ़ें।",
-      "image_alt": "भगवद गीता 6.23 संयोग और वियोग का अर्थ और सच्चा योग",
+      "url": "https://krishnbhakti.com/hindi-blogs/bhagavad-gita-2-25-hindi-soul-immortality-peace",
+      "file": "hindi-blogs/bhagavad-gita-2-25-hindi-soul-immortality-peace.html",
+      "title": "Bhagavad Gita 2.25 in Hindi: आत्मा की अमरता और जीवन का सत्य",
+      "meta_description": "गीता के दूसरे अध्याय के 25वें श्लोक में जानिए आत्मा के अव्यक्त और अमर स्वरूप का रहस्य। जीवन के हर डर से मुक्ति पाएं। पढ़ें पूर्ण हिंदी अर्थ और व्याख्या।",
+      "image_alt": "Bhagavad Gita 2.25 in Hindi depicting the eternal and unmanifest nature of the soul",
       "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     },
     {
       "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you",
       "file": "english-blogs/bhagavad-gita-6-6-the-mind-you-control-becomes-the-mind-that-saves-you.html",
-      "image_alt": "Bhagavad Gita 6.6 Atmana Sargo Jitah Meaning and Mind Control illustration",
+      "meta_description": "Explore Bhagavad Gita 6.6 meaning of Atmana Sargo Jitah. Learn how a controlled mind becomes your greatest friend and an uncontrolled mind your enemy.",
+      "image_alt": "Bhagavad Gita 6.6 verse illustration showing mind control and Atmana Sargo Jitah meaning",
+      "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
+    },
+    {
+      "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en",
+      "file": "english-blogs/bhagavad-gita-2-48-yogastha-kuru-karmani-en.html",
+      "meta_description": "Discover Bhagavad Gita 2.48 Yogastha Kuru Karmani. Learn the true meaning of equanimity, detachment from results, and how to practice Karma Yoga today.",
+      "image_alt": "Lord Krishna explaining Yogastha Kuru Karmani and equanimity to Arjuna in Bhagavad Gita 2.48",
+      "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
+    },
+    {
+      "url": "https://krishnbhakti.com/hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai",
+      "file": "hindi-blogs/gita-shloka-6-23-dukh-se-viyog-hi-yog-hai.html",
+      "title": "संयोग और वियोग का अर्थ क्या है? गीता 6.23 व्याख्या",
+      "meta_description": "संयोग और वियोग का अर्थ समझें भगवद गीता 6.23 के माध्यम से। जानें कैसे दुख के संयोग का टूटना ही असली योग है और इसे दृढ़ निश्चय से कैसे साधें।",
+      "image_alt": "संयोग और वियोग का अर्थ भगवद गीता 6.23",
       "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     },
     {
       "url": "https://krishnbhakti.com/hindi-blogs/bhagavad-gita-chapter-6-verse-34-hindi",
       "file": "hindi-blogs/bhagavad-gita-chapter-6-verse-34-hindi.html",
-      "title": "गीता 6.34: मन को वश में कैसे करें? अर्जुन का प्रश्न और उपाय",
-      "meta_description": "मन चंचल और बेकाबू है - गीता 6.34 में अर्जुन यही पूछता है। जानिए भगवद गीता के अनुसार मन को वश में करने का उपाय और शांति पाने का मार्ग।",
-      "image_alt": "गीता 6.34 मन को वश में कैसे करें अर्जुन का प्रश्न",
-      "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
-    },
-    {
-      "url": "https://krishnbhakti.com/gita-gpt",
-      "file": "gita-gpt.html",
-      "title": "Gita GPT Free: Ask Life Questions & Get Bhagavad Gita Answers",
-      "image_alt": "Gita GPT free online AI tool for Bhagavad Gita answers in Hindi and English",
+      "title": "गीता 6.34: मन को वश में कैसे करें? अर्जुन का प्रश्न और अर्थ",
+      "meta_description": "मन चंचल है और वायु की तरह बेकाबू है - गीता 6.34 में अर्जुन का यही प्रश्न है। जानिए मन को वश में करने का सही उपाय और शांति पाने का व्यावहारिक मार्ग।",
+      "image_alt": "भगवद गीता अध्याय 6 श्लोक 34 हिंदी अर्थ और मन को वश में करने का उपाय",
       "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     },
     {
       "url": "https://krishnbhakti.com/vrat",
       "file": "vrat.html",
-      "title": "Hindu Vrat 2026 Dates: Complete Festival & Fasting Calendar",
-      "meta_description": "Explore the complete Hindu Vrat 2026 calendar with exact dates, fasting rules, and festival details. Find upcoming vrat dates and significance on krishnbhakti.com.",
-      "image_alt": "Hindu Vrat and Festival Calendar 2026 listing fasting dates",
+      "title": "Puja Ka Vrat Kab Hai 2026: Complete Hindu Vrat List & Dates",
+      "meta_description": "Check Puja ka vrat kab hai 2026 dates, Hindu fasting calendar, and auspicious days. Find complete schedule for Ekadashi, Purnima, and monthly vrat.",
+      "image_alt": "Puja ka vrat kab hai 2026 calendar and fasting dates",
+      "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
+    },
+    {
+      "url": "https://krishnbhakti.com/gita-gpt",
+      "file": "gita-gpt.html",
+      "title": "Gita GPT Free: Ask Questions & Get Bhagavad Gita Answers Online",
+      "image_alt": "Gita GPT free online AI tool for Bhagavad Gita answers in Hindi and English",
       "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     },
     {
       "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins",
       "file": "english-blogs/bhagavad-gita-6-12-sit-focus-the-mind-this-is-how-meditation-begins.html",
-      "title": "Bhagavad Gita 6.12: How to Begin Meditation & Purify the Mind",
-      "meta_description": "Read Bhagavad Gita 6.12 meaning. Learn Krishna's simple meditation steps: sit steady, focus the mind, control senses, and purify the self for peace.",
-      "image_alt": "Bhagavad Gita 6.12 illustration showing meditation posture, one-pointed mind, and sense control for inner purification",
-      "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
-    },
-    {
-      "url": "https://krishnbhakti.com/english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering",
-      "file": "english-blogs/bhagavad-gita-6-17-balance-in-eating-rest-work-sleep-ends-all-suffering.html",
-      "title": "Bhagavad Gita 6.17: Yuktahara Viharasya for Balanced Life",
-      "meta_description": "Discover Bhagavad Gita 6.17 meaning. Learn how yuktahara viharasya—balanced eating, rest, work, and sleep—ends all suffering according to Krishna.",
-      "image_alt": "Bhagavad Gita 6.17 illustration representing balanced eating, rest, work, and sleep as taught by Lord Krishna",
+      "title": "Bhagavad Gita 6.12: Sit Still and Focus the Mind in Meditation",
+      "meta_description": "Bhagavad Gita 6.12 explains how meditation begins: sit in a steady seat, make the mind one-pointed, and control the senses. Read the simple steps.",
+      "image_alt": "Bhagavad Gita 6.12 illustration of a person sitting in meditation with a focused, one-pointed mind",
       "reason": "AI treatment (gemini:gemini-3.5-flash-lite)"
     }
   ]
